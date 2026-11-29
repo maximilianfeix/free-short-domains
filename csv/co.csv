@@ -49,13 +49,13 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 0-3.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 0-4.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 0-5.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-0-6.co,co,3,mixed,dropping,2026-11-21,2026-11-27T03:23:29Z,rdap_verified,0
+0-6.co,co,3,mixed,dropping,2026-11-21,2026-11-28T03:21:59Z,rdap_verified,0
 0-7.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 0-b.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 0-e.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 0-h.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 0-j.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-0-k.co,co,3,mixed,dropping,2026-10-29,2026-11-27T03:23:29Z,rdap_verified,0
+0-k.co,co,3,mixed,dropping,2026-10-29,2026-11-28T03:21:59Z,rdap_verified,0
 0-l.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 0-m.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 0-n.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -1182,7 +1182,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 11r.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 11s.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 120.co,co,3,digits,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-12a.co,co,3,mixed,dropping,2026-11-11,2026-11-27T03:23:29Z,rdap_verified,0
+12a.co,co,3,mixed,dropping,2026-11-11,2026-11-28T03:21:59Z,rdap_verified,0
 12b.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 12e.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 12j.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -1195,7 +1195,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 12z.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 130.co,co,3,digits,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 131.co,co,3,digits,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-132.co,co,3,digits,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+132.co,co,3,digits,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 133.co,co,3,digits,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 134.co,co,3,digits,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 13c.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -1255,7 +1255,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 15z.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 160.co,co,3,digits,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 162.co,co,3,digits,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-169.co,co,3,digits,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+169.co,co,3,digits,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 16b.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 16c.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 16d.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -1381,7 +1381,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 1cg.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 1cj.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 1cm.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-1cn.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+1cn.co,co,3,mixed,available,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 1co.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 1cq.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 1cr.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -1669,7 +1669,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 1oc.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 1od.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 1oe.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-1of.co,co,3,mixed,available,2026-10-27,2026-11-21T03:21:44Z,rdap_verified,6
+1of.co,co,3,mixed,available,2026-10-27,2026-11-21T03:21:44Z,rdap_verified,7
 1og.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 1oh.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 1oi.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -1893,13 +1893,13 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 1ws.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 1wt.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 1wu.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-1wv.co,co,3,mixed,dropping,2026-10-31,2026-11-27T03:23:29Z,rdap_verified,0
+1wv.co,co,3,mixed,dropping,2026-10-31,2026-11-28T03:21:59Z,rdap_verified,0
 1ww.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 1wx.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-1wy.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+1wy.co,co,3,mixed,available,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 1x3.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 1x4.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-1x5.co,co,3,mixed,dropping,2026-11-01,2026-11-27T03:23:29Z,rdap_verified,0
+1x5.co,co,3,mixed,dropping,2026-11-01,2026-11-28T03:21:59Z,rdap_verified,0
 1x7.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 1x8.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 1x9.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -1941,7 +1941,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 1ym.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 1yn.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 1yo.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-1yp.co,co,3,mixed,dropping,2026-11-12,2026-11-27T03:23:29Z,rdap_verified,0
+1yp.co,co,3,mixed,dropping,2026-11-12,2026-11-28T03:21:59Z,rdap_verified,0
 1yq.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 1yr.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 1ys.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -2011,7 +2011,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 20o.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 20q.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 20r.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-20t.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+20t.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 20u.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 20w.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 20y.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -2047,9 +2047,9 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 23o.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 23p.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 23r.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-23s.co,co,3,mixed,dropping,2026-11-13,2026-11-27T03:23:29Z,rdap_verified,0
+23s.co,co,3,mixed,dropping,2026-11-13,2026-11-28T03:21:59Z,rdap_verified,0
 23t.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-23u.co,co,3,mixed,dropping,2026-10-31,2026-11-27T03:23:29Z,rdap_verified,0
+23u.co,co,3,mixed,dropping,2026-10-31,2026-11-28T03:21:59Z,rdap_verified,0
 23w.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 23y.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 23z.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -2085,7 +2085,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 25p.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 25q.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 25r.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-25s.co,co,3,mixed,dropping,2026-11-13,2026-11-27T03:23:29Z,rdap_verified,0
+25s.co,co,3,mixed,dropping,2026-11-13,2026-11-28T03:21:59Z,rdap_verified,0
 25u.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 25w.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 25y.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -2111,7 +2111,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 26w.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 26x.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 26z.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-273.co,co,3,digits,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+273.co,co,3,digits,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 274.co,co,3,digits,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 275.co,co,3,digits,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 27c.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -2123,7 +2123,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 27l.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 27q.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 27r.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-27s.co,co,3,mixed,dropping,2026-11-13,2026-11-27T03:23:29Z,rdap_verified,0
+27s.co,co,3,mixed,dropping,2026-11-13,2026-11-28T03:21:59Z,rdap_verified,0
 27t.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 27u.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 27v.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -2578,7 +2578,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 2pk.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 2pn.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 2pq.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-2pr.co,co,3,mixed,dropping,2026-11-02,2026-11-27T03:23:29Z,rdap_verified,0
+2pr.co,co,3,mixed,dropping,2026-11-02,2026-11-28T03:21:59Z,rdap_verified,0
 2ps.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 2pu.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 2pv.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -2659,7 +2659,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 2sj.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 2sk.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 2sn.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-2sr.co,co,3,mixed,dropping,2026-11-14,2026-11-27T03:23:29Z,rdap_verified,0
+2sr.co,co,3,mixed,dropping,2026-11-14,2026-11-28T03:21:59Z,rdap_verified,0
 2st.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 2su.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 2sx.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -2900,7 +2900,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 30s.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 30t.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 30u.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-30v.co,co,3,mixed,dropping,2026-11-05,2026-11-27T03:23:29Z,rdap_verified,0
+30v.co,co,3,mixed,dropping,2026-11-05,2026-11-28T03:21:59Z,rdap_verified,0
 30y.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 30z.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 310.co,co,3,digits,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -2942,7 +2942,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 32p.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 32q.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 32r.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-32s.co,co,3,mixed,dropping,2026-11-05,2026-11-27T03:23:29Z,rdap_verified,0
+32s.co,co,3,mixed,dropping,2026-11-05,2026-11-28T03:21:59Z,rdap_verified,0
 32t.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 32v.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 32w.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -3171,7 +3171,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 3e7.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 3ea.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 3eb.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-3ec.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+3ec.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 3ed.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 3eh.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 3ei.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -3380,7 +3380,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 3lo.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 3lq.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 3lr.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-3lu.co,co,3,mixed,dropping,2026-10-31,2026-11-27T03:23:29Z,rdap_verified,0
+3lu.co,co,3,mixed,dropping,2026-10-31,2026-11-28T03:21:59Z,rdap_verified,0
 3lw.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 3ly.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 3lz.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -3635,7 +3635,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 3vl.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 3vm.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 3vn.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-3vo.co,co,3,mixed,dropping,2026-11-11,2026-11-27T03:23:29Z,rdap_verified,0
+3vo.co,co,3,mixed,dropping,2026-11-11,2026-11-28T03:21:59Z,rdap_verified,0
 3vp.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 3vr.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 3vt.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -3759,7 +3759,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 4-h.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 4-i.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 4-l.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-4-m.co,co,3,mixed,dropping,2026-11-10,2026-11-27T03:23:29Z,rdap_verified,0
+4-m.co,co,3,mixed,dropping,2026-11-10,2026-11-28T03:21:59Z,rdap_verified,0
 4-n.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 4-p.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 4-r.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -3790,7 +3790,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 412.co,co,3,digits,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 413.co,co,3,digits,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 415.co,co,3,digits,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-417.co,co,3,digits,dropping,2026-10-31,2026-11-27T03:23:29Z,rdap_verified,0
+417.co,co,3,digits,dropping,2026-10-31,2026-11-28T03:21:59Z,rdap_verified,0
 41a.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 41c.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 41e.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -4155,7 +4155,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 4ge.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 4gg.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 4gh.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-4gi.co,co,3,mixed,dropping,2026-11-05,2026-11-27T03:23:29Z,rdap_verified,0
+4gi.co,co,3,mixed,dropping,2026-11-05,2026-11-28T03:21:59Z,rdap_verified,0
 4gj.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 4gk.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 4gl.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -4258,7 +4258,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 4jy.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 4jz.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 4k0.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-4k1.co,co,3,mixed,dropping,2026-11-03,2026-11-27T03:23:29Z,rdap_verified,0
+4k1.co,co,3,mixed,dropping,2026-11-03,2026-11-28T03:21:59Z,rdap_verified,0
 4k3.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 4k4.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 4k5.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -4580,7 +4580,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 4vs.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 4vt.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 4vu.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-4vv.co,co,3,mixed,dropping,2026-10-29,2026-11-27T03:23:29Z,rdap_verified,0
+4vv.co,co,3,mixed,dropping,2026-10-29,2026-11-28T03:21:59Z,rdap_verified,0
 4vw.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 4vx.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 4vy.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -4771,7 +4771,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 51q.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 51r.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 51t.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-51v.co,co,3,mixed,dropping,2026-11-02,2026-11-27T03:23:29Z,rdap_verified,0
+51v.co,co,3,mixed,dropping,2026-11-02,2026-11-28T03:21:59Z,rdap_verified,0
 51x.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 51y.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 51z.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -4792,7 +4792,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 52z.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 530.co,co,3,digits,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 535.co,co,3,digits,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-536.co,co,3,digits,dropping,2026-10-31,2026-11-27T03:23:29Z,rdap_verified,0
+536.co,co,3,digits,dropping,2026-10-31,2026-11-28T03:21:59Z,rdap_verified,0
 537.co,co,3,digits,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 538.co,co,3,digits,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 53a.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -5135,7 +5135,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 5g2.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 5g3.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 5g4.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-5g5.co,co,3,mixed,dropping,2026-11-02,2026-11-27T03:23:29Z,rdap_verified,0
+5g5.co,co,3,mixed,dropping,2026-11-02,2026-11-28T03:21:59Z,rdap_verified,0
 5g6.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 5g7.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 5g8.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -5254,7 +5254,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 5jr.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 5js.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 5jt.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-5ju.co,co,3,mixed,dropping,2026-11-04,2026-11-27T03:23:29Z,rdap_verified,0
+5ju.co,co,3,mixed,dropping,2026-11-04,2026-11-28T03:21:59Z,rdap_verified,0
 5jv.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 5jw.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 5jx.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -5671,7 +5671,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 5xs.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 5xu.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 5xv.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-5xw.co,co,3,mixed,dropping,2026-11-23,2026-11-27T03:23:29Z,rdap_verified,0
+5xw.co,co,3,mixed,dropping,2026-11-23,2026-11-28T03:21:59Z,rdap_verified,0
 5xz.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 5y0.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 5y1.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -5912,7 +5912,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 66a.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 66c.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 66d.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-66i.co,co,3,mixed,dropping,2026-11-13,2026-11-27T03:23:29Z,rdap_verified,0
+66i.co,co,3,mixed,dropping,2026-11-13,2026-11-28T03:21:59Z,rdap_verified,0
 66k.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 66l.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 66m.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -5950,7 +5950,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 68c.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 68d.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 68e.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-68f.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+68f.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 68g.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 68h.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 68i.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -6074,7 +6074,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6cn.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6cq.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6cr.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-6cs.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+6cs.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 6ct.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6cu.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6cx.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -6383,7 +6383,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6md.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6mf.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6mg.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-6mh.co,co,3,mixed,dropping,2026-11-09,2026-11-27T03:23:29Z,rdap_verified,0
+6mh.co,co,3,mixed,dropping,2026-11-09,2026-11-28T03:21:59Z,rdap_verified,0
 6mi.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6mj.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6ml.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -6461,8 +6461,8 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6ou.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6ov.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6ow.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-6ox.co,co,3,mixed,dropping,2026-11-09,2026-11-27T03:23:29Z,rdap_verified,0
-6oy.co,co,3,mixed,dropping,2026-11-08,2026-11-27T03:23:29Z,rdap_verified,0
+6ox.co,co,3,mixed,dropping,2026-11-09,2026-11-28T03:21:59Z,rdap_verified,0
+6oy.co,co,3,mixed,dropping,2026-11-08,2026-11-28T03:21:59Z,rdap_verified,0
 6p0.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6p1.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6p2.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -6521,7 +6521,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6qo.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6qp.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6qq.co,co,3,mixed,available,2026-10-27,2026-11-25T03:23:58Z,rdap_verified,2
-6qr.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+6qr.co,co,3,mixed,available,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 6qs.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6qt.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6qu.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -6610,7 +6610,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6te.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6tf.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6tg.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-6ti.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+6ti.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 6tj.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6tk.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 6tl.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
@@ -6932,7 +6932,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 73r.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 73t.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 73u.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-73v.co,co,3,mixed,dropping,2026-11-26,2026-11-27T03:23:29Z,rdap_verified,0
+73v.co,co,3,mixed,dropping,2026-11-26,2026-11-28T03:21:59Z,rdap_verified,0
 73w.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 73y.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 740.co,co,3,digits,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -7512,7 +7512,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 7ow.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 7ox.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 7oy.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-7oz.co,co,3,mixed,dropping,2026-11-02,2026-11-27T03:23:29Z,rdap_verified,0
+7oz.co,co,3,mixed,dropping,2026-11-02,2026-11-28T03:21:59Z,rdap_verified,0
 7p0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 7p1.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 7p2.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -7526,7 +7526,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 7pb.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 7pd.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 7pf.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-7pg.co,co,3,mixed,dropping,2026-11-06,2026-11-27T03:23:29Z,rdap_verified,0
+7pg.co,co,3,mixed,dropping,2026-11-06,2026-11-28T03:21:59Z,rdap_verified,0
 7ph.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 7pj.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 7pk.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -7615,9 +7615,9 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 7s8.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 7s9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 7sb.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-7sc.co,co,3,mixed,dropping,2026-11-13,2026-11-27T03:23:29Z,rdap_verified,0
+7sc.co,co,3,mixed,dropping,2026-11-13,2026-11-28T03:21:59Z,rdap_verified,0
 7sd.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-7sf.co,co,3,mixed,dropping,2026-10-29,2026-11-27T03:23:29Z,rdap_verified,0
+7sf.co,co,3,mixed,dropping,2026-10-29,2026-11-28T03:21:59Z,rdap_verified,0
 7sg.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 7sh.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 7si.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -7654,12 +7654,12 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 7tk.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 7tl.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 7tn.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-7to.co,co,3,mixed,dropping,2026-11-14,2026-11-27T03:23:29Z,rdap_verified,0
+7to.co,co,3,mixed,dropping,2026-11-14,2026-11-28T03:21:59Z,rdap_verified,0
 7tq.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 7tr.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 7ts.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 7tu.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-7tv.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+7tv.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 7tw.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 7tx.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 7tz.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -7737,7 +7737,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 7w8.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 7w9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 7wa.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-7wb.co,co,3,mixed,dropping,2026-11-09,2026-11-27T03:23:29Z,rdap_verified,0
+7wb.co,co,3,mixed,dropping,2026-11-09,2026-11-28T03:21:59Z,rdap_verified,0
 7wc.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 7wd.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 7we.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -8060,7 +8060,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 89h.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 89i.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 89j.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-89k.co,co,3,mixed,dropping,2026-11-12,2026-11-27T03:23:29Z,rdap_verified,0
+89k.co,co,3,mixed,dropping,2026-11-12,2026-11-28T03:21:59Z,rdap_verified,0
 89l.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 89m.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 89n.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -8111,13 +8111,13 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 8b9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8ba.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 8bb.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-8bc.co,co,3,mixed,dropping,2026-11-05,2026-11-27T03:23:29Z,rdap_verified,0
+8bc.co,co,3,mixed,dropping,2026-11-05,2026-11-28T03:21:59Z,rdap_verified,0
 8bg.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8bh.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8bi.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8bj.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8bl.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-8bm.co,co,3,mixed,dropping,2026-11-12,2026-11-27T03:23:29Z,rdap_verified,0
+8bm.co,co,3,mixed,dropping,2026-11-12,2026-11-28T03:21:59Z,rdap_verified,0
 8bn.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8bq.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8bs.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -8222,7 +8222,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 8f7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8f9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8fa.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-8fc.co,co,3,mixed,dropping,2026-11-08,2026-11-27T03:23:29Z,rdap_verified,0
+8fc.co,co,3,mixed,dropping,2026-11-08,2026-11-28T03:21:59Z,rdap_verified,0
 8fd.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8fe.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8ff.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -8372,7 +8372,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 8jz.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8k0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8k1.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-8k2.co,co,3,mixed,dropping,2026-11-01,2026-11-27T03:23:29Z,rdap_verified,0
+8k2.co,co,3,mixed,dropping,2026-11-01,2026-11-28T03:21:59Z,rdap_verified,0
 8k3.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8k4.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8k5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -8398,7 +8398,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 8ks.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8kt.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8ku.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-8kv.co,co,3,mixed,dropping,2026-11-11,2026-11-27T03:23:29Z,rdap_verified,0
+8kv.co,co,3,mixed,dropping,2026-11-11,2026-11-28T03:21:59Z,rdap_verified,0
 8kw.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8kx.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8l0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -8674,7 +8674,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 8tg.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8ti.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8tj.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-8tk.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+8tk.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 8tl.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8to.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8tp.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -8802,7 +8802,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 8xp.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8xq.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8xr.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-8xs.co,co,3,mixed,dropping,2026-10-31,2026-11-27T03:23:29Z,rdap_verified,0
+8xs.co,co,3,mixed,dropping,2026-10-31,2026-11-28T03:21:59Z,rdap_verified,0
 8xt.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8xu.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8xv.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -8846,7 +8846,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 8z8.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8z9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8za.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-8zb.co,co,3,mixed,dropping,2026-11-09,2026-11-27T03:23:29Z,rdap_verified,0
+8zb.co,co,3,mixed,dropping,2026-11-09,2026-11-28T03:21:59Z,rdap_verified,0
 8zc.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8zd.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 8zf.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -8933,6 +8933,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 91l.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 91o.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 91p.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
+91r.co,co,3,mixed,dropping,2026-11-28,2026-11-28T03:21:59Z,rdap_verified,0
 91t.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 91u.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 91v.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -9073,7 +9074,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 98p.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 98q.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 98r.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-98s.co,co,3,mixed,dropping,2026-11-13,2026-11-27T03:23:29Z,rdap_verified,0
+98s.co,co,3,mixed,dropping,2026-11-13,2026-11-28T03:21:59Z,rdap_verified,0
 98u.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 98z.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 996.co,co,3,digits,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -9081,7 +9082,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 99e.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 99f.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 99g.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-99h.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+99h.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 99j.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 99l.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 99n.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -9167,7 +9168,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 9ck.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 9cl.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 9cm.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-9cn.co,co,3,mixed,dropping,2026-11-06,2026-11-27T03:23:29Z,rdap_verified,0
+9cn.co,co,3,mixed,dropping,2026-11-06,2026-11-28T03:21:59Z,rdap_verified,0
 9cp.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 9cq.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 9cr.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -9185,7 +9186,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 9d6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 9d7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 9d8.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-9d9.co,co,3,mixed,dropping,2026-11-07,2026-11-27T03:23:29Z,rdap_verified,0
+9d9.co,co,3,mixed,dropping,2026-11-07,2026-11-28T03:21:59Z,rdap_verified,0
 9da.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 9dc.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 9dd.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -9204,7 +9205,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 9dr.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 9ds.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 9dt.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-9du.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+9du.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 9dv.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 9dw.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 9dy.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -9383,7 +9384,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 9jf.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 9jg.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 9jh.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-9ji.co,co,3,mixed,dropping,2026-11-11,2026-11-27T03:23:29Z,rdap_verified,0
+9ji.co,co,3,mixed,dropping,2026-11-11,2026-11-28T03:21:59Z,rdap_verified,0
 9jk.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 9jm.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 9jn.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -9726,7 +9727,7 @@ za.co,co,2,letters,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 9uf.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 9ug.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 9uh.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-9ui.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+9ui.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 9uj.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 9uk.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 9ul.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -9905,9 +9906,9 @@ a-4.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a-6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a-7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a-e.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-a-m.co,co,3,mixed,dropping,2026-11-02,2026-11-27T03:23:29Z,rdap_verified,0
+a-m.co,co,3,mixed,dropping,2026-11-02,2026-11-28T03:21:59Z,rdap_verified,0
 a-s.co,co,3,mixed,available,2026-10-27,2026-11-23T03:24:18Z,rdap_verified,4
-a-t.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+a-t.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 a-w.co,co,3,mixed,available,2026-10-27,2026-11-25T03:23:58Z,rdap_verified,2
 a03.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a06.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -9935,7 +9936,7 @@ a0v.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a0w.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a0y.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a13.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-a15.co,co,3,mixed,available,2026-10-27,2026-11-21T03:21:44Z,rdap_verified,6
+a15.co,co,3,mixed,available,2026-10-27,2026-11-21T03:21:44Z,rdap_verified,7
 a16.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a18.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a19.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -9966,7 +9967,7 @@ a2q.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a2r.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a2t.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a2w.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-a2y.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+a2y.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 a30.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a31.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a32.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -9979,7 +9980,7 @@ a38.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a39.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a3a.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a3b.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-a3c.co,co,3,mixed,dropping,2026-11-27,2026-11-27T03:23:29Z,rdap_verified,0
+a3c.co,co,3,mixed,dropping,2026-11-27,2026-11-28T03:21:59Z,rdap_verified,0
 a3e.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a3f.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a3g.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -10010,7 +10011,7 @@ a4s.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a4t.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
 a4v.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a4w.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-a4x.co,co,3,mixed,dropping,2026-11-22,2026-11-27T03:23:29Z,rdap_verified,0
+a4x.co,co,3,mixed,dropping,2026-11-22,2026-11-28T03:21:59Z,rdap_verified,0
 a52.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a53.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a54.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -10066,7 +10067,7 @@ a6u.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a6v.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a6w.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a6y.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-a6z.co,co,3,mixed,dropping,2026-11-17,2026-11-27T03:23:29Z,rdap_verified,0
+a6z.co,co,3,mixed,dropping,2026-11-17,2026-11-28T03:21:59Z,rdap_verified,0
 a70.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a72.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a73.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -10084,7 +10085,7 @@ a7g.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a7h.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a7j.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a7k.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-a7l.co,co,3,mixed,dropping,2026-10-29,2026-11-27T03:23:29Z,rdap_verified,0
+a7l.co,co,3,mixed,dropping,2026-10-29,2026-11-28T03:21:59Z,rdap_verified,0
 a7o.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a7q.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 a7t.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -10155,7 +10156,7 @@ ab8.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ab9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ac0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ac5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-acn.co,co,3,letters,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+acn.co,co,3,letters,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 ad0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ad3.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ad5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -10163,7 +10164,7 @@ ad6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ad7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ad8.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ad9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-adb.co,co,3,letters,dropping,2026-11-17,2026-11-27T03:23:29Z,rdap_verified,0
+adb.co,co,3,letters,dropping,2026-11-17,2026-11-28T03:21:59Z,rdap_verified,0
 ae0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ae2.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ae3.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -10481,7 +10482,7 @@ b6v.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 b6w.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 b6x.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 b6y.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-b6z.co,co,3,mixed,dropping,2026-11-03,2026-11-27T03:23:29Z,rdap_verified,0
+b6z.co,co,3,mixed,dropping,2026-11-03,2026-11-28T03:21:59Z,rdap_verified,0
 b71.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 b72.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 b73.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -10508,7 +10509,7 @@ b7w.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 b7x.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 b7z.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 b82.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-b83.co,co,3,mixed,dropping,2026-10-29,2026-11-27T03:23:29Z,rdap_verified,0
+b83.co,co,3,mixed,dropping,2026-10-29,2026-11-28T03:21:59Z,rdap_verified,0
 b84.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 b87.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 b89.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -10564,7 +10565,7 @@ ba7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ba9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 bam.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 bb0.co,co,3,mixed,available,2026-10-27,2026-11-22T03:22:12Z,rdap_verified,5
-bb2.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+bb2.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 bb4.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 bb5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 bb6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -10614,7 +10615,7 @@ bh6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 bh7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 bh8.co,co,3,mixed,available,2026-10-27,2026-11-22T03:22:12Z,rdap_verified,5
 bh9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-bhq.co,co,3,letters,dropping,2026-11-23,2026-11-27T03:23:29Z,rdap_verified,0
+bhq.co,co,3,letters,dropping,2026-11-23,2026-11-28T03:21:59Z,rdap_verified,0
 bhs.co,co,3,letters,available,2026-10-27,2026-11-26T03:23:04Z,rdap_verified,1
 bi0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 bi2.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -10691,9 +10692,9 @@ bq7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 bq8.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 bq9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 bqb.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-bqc.co,co,3,letters,dropping,2026-11-11,2026-11-27T03:23:29Z,rdap_verified,0
+bqc.co,co,3,letters,dropping,2026-11-11,2026-11-28T03:21:59Z,rdap_verified,0
 bqd.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-bqh.co,co,3,letters,dropping,2026-11-23,2026-11-27T03:23:29Z,rdap_verified,0
+bqh.co,co,3,letters,dropping,2026-11-23,2026-11-28T03:21:59Z,rdap_verified,0
 bqy.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 br0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 br2.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -10701,7 +10702,7 @@ br3.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 br5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 br6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 br7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-br8.co,co,3,mixed,available,2026-10-27,2026-11-21T03:21:44Z,rdap_verified,6
+br8.co,co,3,mixed,available,2026-10-27,2026-11-21T03:21:44Z,rdap_verified,7
 br9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 brq.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 brr.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -10841,10 +10842,10 @@ c2z.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 c30.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 c31.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 c33.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-c34.co,co,3,mixed,dropping,2026-11-03,2026-11-27T03:23:29Z,rdap_verified,0
+c34.co,co,3,mixed,dropping,2026-11-03,2026-11-28T03:21:59Z,rdap_verified,0
 c35.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 c36.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-c37.co,co,3,mixed,dropping,2026-11-03,2026-11-27T03:23:29Z,rdap_verified,0
+c37.co,co,3,mixed,dropping,2026-11-03,2026-11-28T03:21:59Z,rdap_verified,0
 c39.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 c3b.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 c3c.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -10892,7 +10893,7 @@ c5c.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 c5d.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 c5e.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 c5f.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-c5i.co,co,3,mixed,dropping,2026-10-31,2026-11-27T03:23:29Z,rdap_verified,0
+c5i.co,co,3,mixed,dropping,2026-10-31,2026-11-28T03:21:59Z,rdap_verified,0
 c5j.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 c5l.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 c5p.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -11053,7 +11054,7 @@ ceb.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 cej.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 cev.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 cf0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-cf1.co,co,3,mixed,dropping,2026-11-14,2026-11-27T03:23:29Z,rdap_verified,0
+cf1.co,co,3,mixed,dropping,2026-11-14,2026-11-28T03:21:59Z,rdap_verified,0
 cf2.co,co,3,mixed,available,2026-10-27,2026-11-26T03:23:04Z,rdap_verified,1
 cf3.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 cf5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -11072,7 +11073,7 @@ cg9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 cga.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 cgb.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ch9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-cho.co,co,3,letters,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+cho.co,co,3,letters,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 ci0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ci3.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ci4.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -11227,7 +11228,6 @@ czt.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 czv.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 czz.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 d-b.co,co,3,mixed,available,2026-10-27,2026-11-23T03:24:18Z,rdap_verified,4
-d-d.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 d-e.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 d-g.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 d00.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -11285,6 +11285,7 @@ d23.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 d25.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 d26.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 d27.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
+d29.co,co,3,mixed,dropping,2026-11-28,2026-11-28T03:21:59Z,rdap_verified,0
 d2a.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 d2e.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 d2f.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -11298,7 +11299,7 @@ d35.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 d37.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 d39.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 d3b.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-d3f.co,co,3,mixed,dropping,2026-10-28,2026-11-27T03:23:29Z,rdap_verified,0
+d3f.co,co,3,mixed,dropping,2026-10-28,2026-11-28T03:21:59Z,rdap_verified,0
 d3h.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 d3i.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 d3j.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -11370,7 +11371,7 @@ d68.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 d69.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 d6a.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 d6b.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-d6c.co,co,3,mixed,dropping,2026-11-10,2026-11-27T03:23:29Z,rdap_verified,0
+d6c.co,co,3,mixed,dropping,2026-11-10,2026-11-28T03:21:59Z,rdap_verified,0
 d6d.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 d6f.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 d6g.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -11448,7 +11449,7 @@ d8w.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 d8x.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 d8y.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 d90.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-d91.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+d91.co,co,3,mixed,available,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 d92.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 d93.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 d94.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -11483,7 +11484,7 @@ da5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 da6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 da7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 da9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-dal.co,co,3,letters,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+dal.co,co,3,letters,available,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 das.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 db6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 db9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -11542,7 +11543,7 @@ dj4.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 dj8.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 dj9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 djb.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-djq.co,co,3,letters,dropping,2026-11-19,2026-11-27T03:23:29Z,rdap_verified,0
+djq.co,co,3,letters,dropping,2026-11-19,2026-11-28T03:21:59Z,rdap_verified,0
 dju.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 dk3.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 dk4.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -11596,7 +11597,7 @@ dpk.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 dpq.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 dps.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 dpu.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-dpy.co,co,3,letters,dropping,2026-10-28,2026-11-27T03:23:29Z,rdap_verified,0
+dpy.co,co,3,letters,dropping,2026-10-28,2026-11-28T03:21:59Z,rdap_verified,0
 dq0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 dq3.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 dq4.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -11648,7 +11649,7 @@ dvj.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 dvq.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 dvx.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 dw1.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-dw3.co,co,3,mixed,dropping,2026-11-11,2026-11-27T03:23:29Z,rdap_verified,0
+dw3.co,co,3,mixed,dropping,2026-11-11,2026-11-28T03:21:59Z,rdap_verified,0
 dwb.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 dwk.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 dwu.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -11899,7 +11900,7 @@ e87.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 e89.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 e8b.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 e8c.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-e8d.co,co,3,mixed,dropping,2026-11-20,2026-11-27T03:23:29Z,rdap_verified,0
+e8d.co,co,3,mixed,dropping,2026-11-20,2026-11-28T03:21:59Z,rdap_verified,0
 e8f.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 e8g.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 e8h.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -11989,7 +11990,7 @@ eet.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ef0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ef1.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ef2.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-ef3.co,co,3,mixed,dropping,2026-11-21,2026-11-27T03:23:29Z,rdap_verified,0
+ef3.co,co,3,mixed,dropping,2026-11-21,2026-11-28T03:21:59Z,rdap_verified,0
 ef4.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ef5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ef6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -12058,7 +12059,7 @@ el7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 el8.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 eln.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 em0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-em3.co,co,3,mixed,dropping,2026-11-16,2026-11-27T03:23:29Z,rdap_verified,0
+em3.co,co,3,mixed,dropping,2026-11-16,2026-11-28T03:21:59Z,rdap_verified,0
 em4.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 em6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 em7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -12099,7 +12100,7 @@ epa.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 epb.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 epj.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 epl.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-eq1.co,co,3,mixed,dropping,2026-11-14,2026-11-27T03:23:29Z,rdap_verified,0
+eq1.co,co,3,mixed,dropping,2026-11-14,2026-11-28T03:21:59Z,rdap_verified,0
 eq5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 eq6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 eq7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -12133,7 +12134,7 @@ et1.co,co,3,mixed,available,2026-10-27,2026-11-25T03:23:58Z,rdap_verified,2
 et4.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 et5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 et6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-et7.co,co,3,mixed,dropping,2026-11-05,2026-11-27T03:23:29Z,rdap_verified,0
+et7.co,co,3,mixed,dropping,2026-11-05,2026-11-28T03:21:59Z,rdap_verified,0
 et8.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 et9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 etd.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -12212,7 +12213,6 @@ ezx.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 f-1.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 f-4.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 f-l.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-f-o.co,co,3,mixed,available,2026-10-27,2026-11-25T03:23:58Z,rdap_verified,2
 f01.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 f02.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 f05.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -12365,7 +12365,7 @@ f6c.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 f6d.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 f6e.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 f6g.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-f6h.co,co,3,mixed,dropping,2026-11-03,2026-11-27T03:23:29Z,rdap_verified,0
+f6h.co,co,3,mixed,dropping,2026-11-03,2026-11-28T03:21:59Z,rdap_verified,0
 f6i.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 f6j.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 f6k.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -12473,10 +12473,10 @@ faw.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 fb0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 fb4.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 fb7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-fb8.co,co,3,mixed,dropping,2026-11-01,2026-11-27T03:23:29Z,rdap_verified,0
+fb8.co,co,3,mixed,dropping,2026-11-01,2026-11-28T03:21:59Z,rdap_verified,0
 fb9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 fbi.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-fbj.co,co,3,letters,dropping,2026-11-25,2026-11-27T03:23:29Z,rdap_verified,0
+fbj.co,co,3,letters,dropping,2026-11-25,2026-11-28T03:21:59Z,rdap_verified,0
 fbk.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 fc1.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 fc6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -12489,7 +12489,7 @@ fcv.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 fd2.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 fd5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 fda.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-fdq.co,co,3,letters,dropping,2026-11-02,2026-11-27T03:23:29Z,rdap_verified,0
+fdq.co,co,3,letters,dropping,2026-11-02,2026-11-28T03:21:59Z,rdap_verified,0
 fdt.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 fe0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 fe1.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -12684,7 +12684,7 @@ fxj.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 fxw.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 fy0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 fy2.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-fy3.co,co,3,mixed,available,2026-10-27,2026-11-21T03:21:44Z,rdap_verified,6
+fy3.co,co,3,mixed,available,2026-10-27,2026-11-21T03:21:44Z,rdap_verified,7
 fy4.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 fy5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 fy6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -12764,7 +12764,7 @@ g1z.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 g21.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 g22.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 g25.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-g26.co,co,3,mixed,dropping,2026-11-11,2026-11-27T03:23:29Z,rdap_verified,0
+g26.co,co,3,mixed,dropping,2026-11-11,2026-11-28T03:21:59Z,rdap_verified,0
 g27.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 g28.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 g29.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -12840,7 +12840,7 @@ g5l.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 g5m.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 g5n.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 g5o.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-g5q.co,co,3,mixed,dropping,2026-11-10,2026-11-27T03:23:29Z,rdap_verified,0
+g5q.co,co,3,mixed,dropping,2026-11-10,2026-11-28T03:21:59Z,rdap_verified,0
 g5s.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 g5t.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 g5u.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -12850,7 +12850,7 @@ g5x.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 g5y.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 g5z.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 g62.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-g63.co,co,3,mixed,dropping,2026-10-29,2026-11-27T03:23:29Z,rdap_verified,0
+g63.co,co,3,mixed,dropping,2026-10-29,2026-11-28T03:21:59Z,rdap_verified,0
 g65.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 g67.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 g69.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -13013,7 +13013,7 @@ ge8.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ge9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 gev.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 gf0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-gf2.co,co,3,mixed,dropping,2026-11-17,2026-11-27T03:23:29Z,rdap_verified,0
+gf2.co,co,3,mixed,dropping,2026-11-17,2026-11-28T03:21:59Z,rdap_verified,0
 gf3.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 gf4.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 gf5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -13058,6 +13058,7 @@ gja.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 gji.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 gjr.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 gjt.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
+gju.co,co,3,letters,dropping,2026-11-28,2026-11-28T03:21:59Z,rdap_verified,0
 gjv.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 gjy.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 gjz.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -13245,7 +13246,7 @@ h0z.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 h10.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 h11.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 h12.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-h13.co,co,3,mixed,dropping,2026-11-07,2026-11-27T03:23:29Z,rdap_verified,0
+h13.co,co,3,mixed,dropping,2026-11-07,2026-11-28T03:21:59Z,rdap_verified,0
 h14.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 h15.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 h16.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -13275,7 +13276,7 @@ h26.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 h27.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 h28.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 h29.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-h2b.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+h2b.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 h2c.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 h2d.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 h2e.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -13328,7 +13329,7 @@ h4e.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 h4f.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 h4j.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 h4r.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-h4u.co,co,3,mixed,dropping,2026-10-31,2026-11-27T03:23:29Z,rdap_verified,0
+h4u.co,co,3,mixed,dropping,2026-10-31,2026-11-28T03:21:59Z,rdap_verified,0
 h4z.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 h51.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 h52.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -13514,7 +13515,7 @@ he6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 he7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 he8.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 he9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-heq.co,co,3,letters,dropping,2026-11-17,2026-11-27T03:23:29Z,rdap_verified,0
+heq.co,co,3,letters,dropping,2026-11-17,2026-11-28T03:21:59Z,rdap_verified,0
 hf0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 hf1.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 hf2.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -13551,6 +13552,7 @@ hj7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 hj8.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 hj9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 hjd.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
+hjy.co,co,3,letters,dropping,2026-11-28,2026-11-28T03:21:59Z,rdap_verified,0
 hk0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 hk1.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 hk2.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -13693,7 +13695,7 @@ i-2.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 i-6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 i-7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 i-9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-i-c.co,co,3,mixed,dropping,2026-10-30,2026-11-27T03:23:29Z,rdap_verified,0
+i-c.co,co,3,mixed,dropping,2026-10-30,2026-11-28T03:21:59Z,rdap_verified,0
 i-y.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 i02.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 i03.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -13988,7 +13990,7 @@ ie5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ie6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ie7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ie9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-iej.co,co,3,letters,dropping,2026-11-12,2026-11-27T03:23:29Z,rdap_verified,0
+iej.co,co,3,letters,dropping,2026-11-12,2026-11-28T03:21:59Z,rdap_verified,0
 iez.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 if0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 if3.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -14077,7 +14079,7 @@ iom.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 iox.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ioz.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ip1.co,co,3,mixed,available,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-ip3.co,co,3,mixed,dropping,2026-11-16,2026-11-27T03:23:29Z,rdap_verified,0
+ip3.co,co,3,mixed,dropping,2026-11-16,2026-11-28T03:21:59Z,rdap_verified,0
 ip5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ip7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ipj.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -14127,7 +14129,7 @@ iu9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 iuv.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 iv0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 iv1.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-iv2.co,co,3,mixed,dropping,2026-11-04,2026-11-27T03:23:29Z,rdap_verified,0
+iv2.co,co,3,mixed,dropping,2026-11-04,2026-11-28T03:21:59Z,rdap_verified,0
 iv3.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 iv4.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 iv5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -14142,7 +14144,7 @@ iw4.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 iw5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 iw6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 iw7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-iw8.co,co,3,mixed,dropping,2026-11-15,2026-11-27T03:23:29Z,rdap_verified,0
+iw8.co,co,3,mixed,dropping,2026-11-15,2026-11-28T03:21:59Z,rdap_verified,0
 iw9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 iwj.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 iwq.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -14191,7 +14193,7 @@ izw.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 izx.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 j-7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 j-9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-j-n.co,co,3,mixed,dropping,2026-11-18,2026-11-27T03:23:29Z,rdap_verified,0
+j-n.co,co,3,mixed,dropping,2026-11-18,2026-11-28T03:21:59Z,rdap_verified,0
 j-u.co,co,3,mixed,available,2026-10-27,2026-11-25T03:23:58Z,rdap_verified,2
 j-x.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 j-y.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -14229,7 +14231,7 @@ j1d.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 j1e.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 j1f.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 j1g.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-j1h.co,co,3,mixed,dropping,2026-11-21,2026-11-27T03:23:29Z,rdap_verified,0
+j1h.co,co,3,mixed,dropping,2026-11-21,2026-11-28T03:21:59Z,rdap_verified,0
 j1i.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 j1k.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 j1l.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -14384,7 +14386,7 @@ j72.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 j73.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 j75.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 j76.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-j78.co,co,3,mixed,dropping,2026-10-31,2026-11-27T03:23:29Z,rdap_verified,0
+j78.co,co,3,mixed,dropping,2026-10-31,2026-11-28T03:21:59Z,rdap_verified,0
 j79.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 j7a.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 j7b.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -14467,7 +14469,7 @@ j9q.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 j9r.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 j9s.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 j9t.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-j9u.co,co,3,mixed,dropping,2026-10-31,2026-11-27T03:23:29Z,rdap_verified,0
+j9u.co,co,3,mixed,dropping,2026-10-31,2026-11-28T03:21:59Z,rdap_verified,0
 j9v.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 j9w.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 j9x.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -14647,7 +14649,7 @@ jt7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 jt9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 jtl.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 jto.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-jtv.co,co,3,letters,dropping,2026-11-21,2026-11-27T03:23:29Z,rdap_verified,0
+jtv.co,co,3,letters,dropping,2026-11-21,2026-11-28T03:21:59Z,rdap_verified,0
 jtx.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ju0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ju2.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -14679,10 +14681,10 @@ jw5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 jw6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 jw9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 jwi.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-jwj.co,co,3,letters,dropping,2026-11-03,2026-11-27T03:23:29Z,rdap_verified,0
+jwj.co,co,3,letters,dropping,2026-11-03,2026-11-28T03:21:59Z,rdap_verified,0
 jwv.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 jx1.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-jx4.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+jx4.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 jx5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 jx6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 jx8.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -14714,7 +14716,6 @@ k-4.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 k-5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 k-6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 k-8.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-k-d.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 k-g.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 k01.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 k02.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -14768,7 +14769,7 @@ k1r.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 k1t.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 k1u.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 k1v.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-k1w.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+k1w.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 k1y.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 k1z.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 k20.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -14992,7 +14993,7 @@ ka7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ka8.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ka9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 kac.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-kb2.co,co,3,mixed,dropping,2026-11-06,2026-11-27T03:23:29Z,rdap_verified,0
+kb2.co,co,3,mixed,dropping,2026-11-06,2026-11-28T03:21:59Z,rdap_verified,0
 kb3.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 kb5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 kb7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -15075,7 +15076,7 @@ kj4.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 kj5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 kj6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 kja.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-kjn.co,co,3,letters,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+kjn.co,co,3,letters,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 kjt.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 kjv.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 kk0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -15210,7 +15211,7 @@ kw3.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 kw4.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 kw5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 kw6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-kw7.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+kw7.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 kw8.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 kw9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 kwl.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -15313,7 +15314,7 @@ l1v.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 l1w.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 l1y.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 l1z.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-l20.co,co,3,mixed,dropping,2026-10-30,2026-11-27T03:23:29Z,rdap_verified,0
+l20.co,co,3,mixed,dropping,2026-10-30,2026-11-28T03:21:59Z,rdap_verified,0
 l28.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 l29.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 l2a.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -15327,7 +15328,7 @@ l2k.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 l2l.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 l2m.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 l2n.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-l2p.co,co,3,mixed,dropping,2026-11-10,2026-11-27T03:23:29Z,rdap_verified,0
+l2p.co,co,3,mixed,dropping,2026-11-10,2026-11-28T03:21:59Z,rdap_verified,0
 l2s.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 l2u.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 l2v.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -15400,7 +15401,7 @@ l5m.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 l5n.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 l5o.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 l5q.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-l5r.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+l5r.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 l5s.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 l5t.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 l5u.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -15571,7 +15572,7 @@ le4.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 le7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 le8.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 le9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-leq.co,co,3,letters,dropping,2026-11-02,2026-11-27T03:23:29Z,rdap_verified,0
+leq.co,co,3,letters,dropping,2026-11-02,2026-11-28T03:21:59Z,rdap_verified,0
 lf0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 lf2.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 lf4.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -15702,7 +15703,7 @@ lsz.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 lt1.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 lt2.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 lt4.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-lt5.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+lt5.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 lt6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 lt7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 lt9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -15736,7 +15737,7 @@ lx6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 lx9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 lxb.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 lxf.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-lxl.co,co,3,letters,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+lxl.co,co,3,letters,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 lxq.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 lxs.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 lxt.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -15769,9 +15770,7 @@ lzu.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 lzx.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 m-0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 m-8.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-m-j.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-m-r.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
-m-x.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
+m-r.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 m00.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 m01.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 m02.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -15978,7 +15977,7 @@ m9u.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 m9v.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 m9w.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 m9x.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-m9y.co,co,3,mixed,dropping,2026-11-24,2026-11-27T03:23:29Z,rdap_verified,0
+m9y.co,co,3,mixed,dropping,2026-11-24,2026-11-28T03:21:59Z,rdap_verified,0
 m9z.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ma4.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ma5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -16075,7 +16074,7 @@ mo2.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 mo7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 mo9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 mot.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-mou.co,co,3,letters,dropping,2026-11-01,2026-11-27T03:23:29Z,rdap_verified,0
+mou.co,co,3,letters,dropping,2026-11-01,2026-11-28T03:21:59Z,rdap_verified,0
 mp2.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 mp6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 mp7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -16091,7 +16090,7 @@ mq6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 mq7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 mq8.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 mq9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-mqc.co,co,3,letters,dropping,2026-11-19,2026-11-27T03:23:29Z,rdap_verified,0
+mqc.co,co,3,letters,dropping,2026-11-19,2026-11-28T03:21:59Z,rdap_verified,0
 mqe.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 mqn.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 mqv.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -16120,7 +16119,7 @@ mu5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 mu6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 muj.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 muz.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-mv4.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+mv4.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 mv5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 mv6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 mv7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -16164,12 +16163,12 @@ mzw.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 mzy.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 mzz.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 n-6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-n-t.co,co,3,mixed,dropping,2026-10-29,2026-11-27T03:23:29Z,rdap_verified,0
+n-t.co,co,3,mixed,dropping,2026-10-29,2026-11-28T03:21:59Z,rdap_verified,0
 n-y.co,co,3,mixed,available,2026-10-27,2026-11-25T03:23:58Z,rdap_verified,2
 n00.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 n01.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 n03.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-n04.co,co,3,mixed,dropping,2026-11-05,2026-11-27T03:23:29Z,rdap_verified,0
+n04.co,co,3,mixed,dropping,2026-11-05,2026-11-28T03:21:59Z,rdap_verified,0
 n05.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 n06.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 n07.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -16383,9 +16382,10 @@ n7y.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 n7z.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 n80.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 n82.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
+n83.co,co,3,mixed,dropping,2026-11-28,2026-11-28T03:21:59Z,rdap_verified,0
 n84.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 n85.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-n87.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+n87.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 n8a.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 n8b.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 n8d.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -16488,7 +16488,7 @@ nf7.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 nf8.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 nf9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 nff.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-nfi.co,co,3,letters,dropping,2026-11-01,2026-11-27T03:23:29Z,rdap_verified,0
+nfi.co,co,3,letters,dropping,2026-11-01,2026-11-28T03:21:59Z,rdap_verified,0
 nfj.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ng0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 ng1.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -16545,7 +16545,7 @@ nm5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 nm6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 nm9.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 nmt.co,co,3,letters,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-nmv.co,co,3,letters,dropping,2026-11-02,2026-11-27T03:23:29Z,rdap_verified,0
+nmv.co,co,3,letters,dropping,2026-11-02,2026-11-28T03:21:59Z,rdap_verified,0
 nn0.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 nn1.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 nn3.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -16674,7 +16674,6 @@ o-4.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 o-5.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 o-6.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 o-v.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-o-x.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 o-y.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 o00.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 o01.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -16825,7 +16824,7 @@ o56.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 o57.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 o58.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 o59.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
-o5a.co,co,3,mixed,dropping,2026-10-29,2026-11-27T03:23:29Z,rdap_verified,0
+o5a.co,co,3,mixed,dropping,2026-10-29,2026-11-28T03:21:59Z,rdap_verified,0
 o5b.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 o5c.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
 o5d.co,co,3,mixed,available,2026-10-27,2026-11-18T03:22:39Z,rdap_verified,9
@@ -17154,7 +17153,7 @@ oqc.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 oqd.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 oqi.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 oqp.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-oqq.co,co,3,letters,dropping,2026-11-26,2026-11-27T03:23:29Z,rdap_verified,0
+oqq.co,co,3,letters,dropping,2026-11-26,2026-11-28T03:21:59Z,rdap_verified,0
 oqv.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 oqx.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 or0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -17205,7 +17204,7 @@ ov4.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 ov5.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 ov6.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 ov7.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-ov9.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+ov9.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 ovj.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 ovr.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 ow0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -17226,7 +17225,7 @@ ox3.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 ox4.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 ox5.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 ox6.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-ox7.co,co,3,mixed,dropping,2026-11-11,2026-11-27T03:23:29Z,rdap_verified,0
+ox7.co,co,3,mixed,dropping,2026-11-11,2026-11-28T03:21:59Z,rdap_verified,0
 ox8.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 ox9.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 oxp.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -17343,7 +17342,7 @@ p3h.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 p3i.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 p3j.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 p3m.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-p3o.co,co,3,mixed,available,2026-10-27,2026-11-21T03:21:44Z,rdap_verified,6
+p3o.co,co,3,mixed,available,2026-10-27,2026-11-21T03:21:44Z,rdap_verified,7
 p3q.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 p3s.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 p3u.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -17526,7 +17525,7 @@ pb0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 pb2.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 pb3.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 pb4.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-pb5.co,co,3,mixed,dropping,2026-11-17,2026-11-27T03:23:29Z,rdap_verified,0
+pb5.co,co,3,mixed,dropping,2026-11-17,2026-11-28T03:21:59Z,rdap_verified,0
 pb6.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 pb8.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 pbf.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -17591,7 +17590,7 @@ pk0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 pk3.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 pk4.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 pk5.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-pk6.co,co,3,mixed,dropping,2026-11-11,2026-11-27T03:23:29Z,rdap_verified,0
+pk6.co,co,3,mixed,dropping,2026-11-11,2026-11-28T03:21:59Z,rdap_verified,0
 pkk.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 pkn.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 pl0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -17648,7 +17647,7 @@ pqv.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 pqz.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 pr0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 pr1.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-pr5.co,co,3,mixed,dropping,2026-11-12,2026-11-27T03:23:29Z,rdap_verified,0
+pr5.co,co,3,mixed,dropping,2026-11-12,2026-11-28T03:21:59Z,rdap_verified,0
 pr6.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 prc.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 prd.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -17676,7 +17675,7 @@ puz.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 pv0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 pv1.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 pv2.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-pv4.co,co,3,mixed,dropping,2026-10-29,2026-11-27T03:23:29Z,rdap_verified,0
+pv4.co,co,3,mixed,dropping,2026-10-29,2026-11-28T03:21:59Z,rdap_verified,0
 pv5.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 pv6.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 pv7.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -17834,7 +17833,7 @@ q34.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 q35.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 q36.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 q37.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-q38.co,co,3,mixed,dropping,2026-10-29,2026-11-27T03:23:29Z,rdap_verified,0
+q38.co,co,3,mixed,dropping,2026-10-29,2026-11-28T03:21:59Z,rdap_verified,0
 q3b.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 q3c.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 q3e.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -18052,7 +18051,7 @@ q9y.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 q9z.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qa0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qa3.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-qa4.co,co,3,mixed,dropping,2026-11-10,2026-11-27T03:23:29Z,rdap_verified,0
+qa4.co,co,3,mixed,dropping,2026-11-10,2026-11-28T03:21:59Z,rdap_verified,0
 qa6.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qa7.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qa8.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -18144,7 +18143,7 @@ qh6.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qh7.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qh8.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qh9.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-qhi.co,co,3,letters,dropping,2026-11-22,2026-11-27T03:23:29Z,rdap_verified,0
+qhi.co,co,3,letters,dropping,2026-11-22,2026-11-28T03:21:59Z,rdap_verified,0
 qhu.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qhx.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qi0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -18233,7 +18232,7 @@ qn7.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qn8.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qn9.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qni.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-qnk.co,co,3,letters,dropping,2026-11-01,2026-11-27T03:23:29Z,rdap_verified,0
+qnk.co,co,3,letters,dropping,2026-11-01,2026-11-28T03:21:59Z,rdap_verified,0
 qnu.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qnv.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qnz.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -18270,12 +18269,12 @@ qpz.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qq0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qq4.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qq7.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-qq8.co,co,3,mixed,dropping,2026-11-09,2026-11-27T03:23:29Z,rdap_verified,0
+qq8.co,co,3,mixed,dropping,2026-11-09,2026-11-28T03:21:59Z,rdap_verified,0
 qqo.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qqq.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qqr.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qqx.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-qr6.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+qr6.co,co,3,mixed,available,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 qr8.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qr9.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qri.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -18307,7 +18306,7 @@ qt7.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qt8.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qt9.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qtb.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-qtf.co,co,3,letters,dropping,2026-11-20,2026-11-27T03:23:29Z,rdap_verified,0
+qtf.co,co,3,letters,dropping,2026-11-20,2026-11-28T03:21:59Z,rdap_verified,0
 qtm.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qtu.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 qu0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -18444,7 +18443,7 @@ r1x.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 r1y.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 r1z.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 r20.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-r23.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+r23.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 r24.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 r25.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 r27.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -18464,7 +18463,7 @@ r2t.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 r2v.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 r2y.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 r2z.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-r30.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+r30.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 r31.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 r33.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 r36.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -18536,7 +18535,7 @@ r5m.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 r5p.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 r5q.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 r5r.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-r5s.co,co,3,mixed,dropping,2026-11-15,2026-11-27T03:23:29Z,rdap_verified,0
+r5s.co,co,3,mixed,dropping,2026-11-15,2026-11-28T03:21:59Z,rdap_verified,0
 r5t.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 r5u.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 r5v.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -18653,7 +18652,7 @@ r9w.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 r9x.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 r9z.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 ra0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-ra2.co,co,3,mixed,dropping,2026-11-16,2026-11-27T03:23:29Z,rdap_verified,0
+ra2.co,co,3,mixed,dropping,2026-11-16,2026-11-28T03:21:59Z,rdap_verified,0
 ra5.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 ra6.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 ra7.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -18746,7 +18745,7 @@ rko.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 rl0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 rl1.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 rl3.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-rl4.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+rl4.co,co,3,mixed,available,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 rl6.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 rl7.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 rl9.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -18827,7 +18826,7 @@ ruq.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 ruy.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 rv0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 rv1.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-rv2.co,co,3,mixed,dropping,2026-10-31,2026-11-27T03:23:29Z,rdap_verified,0
+rv2.co,co,3,mixed,dropping,2026-10-31,2026-11-28T03:21:59Z,rdap_verified,0
 rv4.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 rv5.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 rv6.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -18895,8 +18894,6 @@ s-4.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 s-6.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 s-8.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 s-9.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-s-d.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-s-g.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 s01.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 s02.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 s03.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -19241,7 +19238,7 @@ so6.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 so7.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 so8.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 sod.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-sp3.co,co,3,mixed,available,2026-10-27,2026-11-21T03:21:44Z,rdap_verified,6
+sp3.co,co,3,mixed,available,2026-10-27,2026-11-21T03:21:44Z,rdap_verified,7
 sp4.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 sp5.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 sp7.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -19403,7 +19400,7 @@ t34.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 t36.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 t38.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 t3a.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-t3b.co,co,3,mixed,dropping,2026-10-29,2026-11-27T03:23:29Z,rdap_verified,0
+t3b.co,co,3,mixed,dropping,2026-10-29,2026-11-28T03:21:59Z,rdap_verified,0
 t3c.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 t3d.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 t3g.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -19508,7 +19505,7 @@ t7h.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 t7i.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 t7j.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 t7k.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-t7m.co,co,3,mixed,dropping,2026-11-24,2026-11-27T03:23:29Z,rdap_verified,0
+t7m.co,co,3,mixed,dropping,2026-11-24,2026-11-28T03:21:59Z,rdap_verified,0
 t7p.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 t7q.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 t7u.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -19748,7 +19745,7 @@ tvb.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 tvq.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 tvr.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 tvw.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-tvy.co,co,3,letters,dropping,2026-11-16,2026-11-27T03:23:29Z,rdap_verified,0
+tvy.co,co,3,letters,dropping,2026-11-16,2026-11-28T03:21:59Z,rdap_verified,0
 tw3.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 tw4.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 tw5.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -19840,7 +19837,7 @@ u11.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 u13.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 u15.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 u17.co,co,3,mixed,available,2026-10-27,2026-11-23T03:24:18Z,rdap_verified,4
-u18.co,co,3,mixed,dropping,2026-11-05,2026-11-27T03:23:29Z,rdap_verified,0
+u18.co,co,3,mixed,dropping,2026-11-05,2026-11-28T03:21:59Z,rdap_verified,0
 u19.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 u1a.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 u1b.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -19898,7 +19895,7 @@ u30.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 u32.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 u35.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 u36.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-u38.co,co,3,mixed,dropping,2026-11-08,2026-11-27T03:23:29Z,rdap_verified,0
+u38.co,co,3,mixed,dropping,2026-11-08,2026-11-28T03:21:59Z,rdap_verified,0
 u39.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 u3b.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 u3c.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -19979,7 +19976,7 @@ u5w.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 u5x.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 u5y.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 u5z.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-u60.co,co,3,mixed,dropping,2026-11-03,2026-11-27T03:23:29Z,rdap_verified,0
+u60.co,co,3,mixed,dropping,2026-11-03,2026-11-28T03:21:59Z,rdap_verified,0
 u62.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 u63.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 u66.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -20004,7 +20001,7 @@ u6p.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 u6q.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 u6r.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 u6s.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-u6t.co,co,3,mixed,dropping,2026-11-03,2026-11-27T03:23:29Z,rdap_verified,0
+u6t.co,co,3,mixed,dropping,2026-11-03,2026-11-28T03:21:59Z,rdap_verified,0
 u6u.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 u6v.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 u6w.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -20120,7 +20117,7 @@ ua7.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 ua8.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 ua9.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 uac.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-uam.co,co,3,letters,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+uam.co,co,3,letters,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 uaz.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 ub0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 ub3.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -20168,7 +20165,7 @@ uei.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 uej.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 uek.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 ueq.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-uew.co,co,3,letters,dropping,2026-11-11,2026-11-27T03:23:29Z,rdap_verified,0
+uew.co,co,3,letters,dropping,2026-11-11,2026-11-28T03:21:59Z,rdap_verified,0
 uex.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 uf1.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 uf2.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -20318,7 +20315,7 @@ uqf.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 uql.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 uqm.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 uqp.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-uqq.co,co,3,letters,dropping,2026-11-16,2026-11-27T03:23:29Z,rdap_verified,0
+uqq.co,co,3,letters,dropping,2026-11-16,2026-11-28T03:21:59Z,rdap_verified,0
 uqv.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 uqw.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 uqx.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -20354,11 +20351,11 @@ uu0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 uu1.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 uu4.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 uu7.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-uuk.co,co,3,letters,dropping,2026-11-17,2026-11-27T03:23:29Z,rdap_verified,0
+uuk.co,co,3,letters,dropping,2026-11-17,2026-11-28T03:21:59Z,rdap_verified,0
 uul.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 uut.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 uuv.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-uuz.co,co,3,letters,dropping,2026-11-26,2026-11-27T03:23:29Z,rdap_verified,0
+uuz.co,co,3,letters,dropping,2026-11-26,2026-11-28T03:21:59Z,rdap_verified,0
 uv0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 uv2.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 uv3.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -20367,7 +20364,7 @@ uv5.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 uv6.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 uv7.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 uv8.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-uvk.co,co,3,letters,dropping,2026-11-05,2026-11-27T03:23:29Z,rdap_verified,0
+uvk.co,co,3,letters,dropping,2026-11-05,2026-11-28T03:21:59Z,rdap_verified,0
 uvn.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 uvr.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 uw0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -20436,7 +20433,7 @@ v-0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 v-4.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 v-6.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 v-9.co,co,3,mixed,available,2026-10-27,2026-11-23T03:24:18Z,rdap_verified,4
-v-o.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+v-o.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 v01.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 v03.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 v04.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -20467,7 +20464,7 @@ v0t.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 v0u.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 v0v.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 v0w.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-v0x.co,co,3,mixed,dropping,2026-11-12,2026-11-27T03:23:29Z,rdap_verified,0
+v0x.co,co,3,mixed,dropping,2026-11-12,2026-11-28T03:21:59Z,rdap_verified,0
 v0y.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 v0z.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 v15.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -20748,7 +20745,7 @@ vd6.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 vd7.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 vd8.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 vd9.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-vdh.co,co,3,letters,dropping,2026-11-04,2026-11-27T03:23:29Z,rdap_verified,0
+vdh.co,co,3,letters,dropping,2026-11-04,2026-11-28T03:21:59Z,rdap_verified,0
 vdk.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 vdm.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 vdz.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -20824,13 +20821,13 @@ vl3.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 vl4.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 vl5.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 vl6.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-vl7.co,co,3,mixed,dropping,2026-11-26,2026-11-27T03:23:29Z,rdap_verified,0
+vl7.co,co,3,mixed,dropping,2026-11-26,2026-11-28T03:21:59Z,rdap_verified,0
 vl8.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 vl9.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 vli.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 vlo.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 vlu.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-vm0.co,co,3,mixed,dropping,2026-11-11,2026-11-27T03:23:29Z,rdap_verified,0
+vm0.co,co,3,mixed,dropping,2026-11-11,2026-11-28T03:21:59Z,rdap_verified,0
 vm1.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 vm5.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 vm6.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -20881,7 +20878,7 @@ vqf.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 vql.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 vqn.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 vqr.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-vqt.co,co,3,letters,dropping,2026-11-10,2026-11-27T03:23:29Z,rdap_verified,0
+vqt.co,co,3,letters,dropping,2026-11-10,2026-11-28T03:21:59Z,rdap_verified,0
 vqv.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 vqw.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 vr0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -21068,7 +21065,7 @@ w33.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 w36.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 w38.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 w39.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-w3c.co,co,3,mixed,dropping,2026-11-15,2026-11-27T03:23:29Z,rdap_verified,0
+w3c.co,co,3,mixed,dropping,2026-11-15,2026-11-28T03:21:59Z,rdap_verified,0
 w3e.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 w3g.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 w3h.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -21173,7 +21170,7 @@ w6y.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 w6z.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 w72.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 w73.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-w74.co,co,3,mixed,dropping,2026-11-26,2026-11-27T03:23:29Z,rdap_verified,0
+w74.co,co,3,mixed,dropping,2026-11-26,2026-11-28T03:21:59Z,rdap_verified,0
 w75.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 w76.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 w77.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -21300,7 +21297,7 @@ wdx.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 wdz.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 we0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 we5.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-we7.co,co,3,mixed,dropping,2026-10-28,2026-11-27T03:23:29Z,rdap_verified,0
+we7.co,co,3,mixed,dropping,2026-10-28,2026-11-28T03:21:59Z,rdap_verified,0
 we8.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 web.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 wee.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -21351,8 +21348,8 @@ wj9.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 wjf.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 wjg.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 wji.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-wjk.co,co,3,letters,dropping,2026-11-03,2026-11-27T03:23:29Z,rdap_verified,0
-wjr.co,co,3,letters,dropping,2026-11-03,2026-11-27T03:23:29Z,rdap_verified,0
+wjk.co,co,3,letters,dropping,2026-11-03,2026-11-28T03:21:59Z,rdap_verified,0
+wjr.co,co,3,letters,dropping,2026-11-03,2026-11-28T03:21:59Z,rdap_verified,0
 wju.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 wjy.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 wk1.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -21418,7 +21415,7 @@ wpc.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 wpg.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 wpl.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 wpo.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-wpq.co,co,3,letters,dropping,2026-11-12,2026-11-27T03:23:29Z,rdap_verified,0
+wpq.co,co,3,letters,dropping,2026-11-12,2026-11-28T03:21:59Z,rdap_verified,0
 wpz.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 wq0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 wq1.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -21777,7 +21774,7 @@ x8v.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 x8w.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 x8y.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 x8z.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-x92.co,co,3,mixed,dropping,2026-11-16,2026-11-27T03:23:29Z,rdap_verified,0
+x92.co,co,3,mixed,dropping,2026-11-16,2026-11-28T03:21:59Z,rdap_verified,0
 x93.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 x94.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 x95.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -21807,7 +21804,7 @@ x9v.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 x9w.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 x9x.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 x9y.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-x9z.co,co,3,mixed,dropping,2026-10-29,2026-11-27T03:23:29Z,rdap_verified,0
+x9z.co,co,3,mixed,dropping,2026-10-29,2026-11-28T03:21:59Z,rdap_verified,0
 xa0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xa1.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xa3.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -21864,12 +21861,12 @@ xe7.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xe8.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xe9.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xea.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-xeb.co,co,3,letters,dropping,2026-10-31,2026-11-27T03:23:29Z,rdap_verified,0
+xeb.co,co,3,letters,dropping,2026-10-31,2026-11-28T03:21:59Z,rdap_verified,0
 xec.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xef.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xeg.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-xej.co,co,3,letters,dropping,2026-10-31,2026-11-27T03:23:29Z,rdap_verified,0
-xek.co,co,3,letters,dropping,2026-11-02,2026-11-27T03:23:29Z,rdap_verified,0
+xej.co,co,3,letters,dropping,2026-10-31,2026-11-28T03:21:59Z,rdap_verified,0
+xek.co,co,3,letters,dropping,2026-11-02,2026-11-28T03:21:59Z,rdap_verified,0
 xep.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xf0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xf1.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -21951,7 +21948,7 @@ xjq.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xjs.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xju.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xjv.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-xk0.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+xk0.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 xk2.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xk3.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xk4.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -22097,7 +22094,7 @@ xto.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xtq.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xtw.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xu0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-xu5.co,co,3,mixed,dropping,2026-11-02,2026-11-27T03:23:29Z,rdap_verified,0
+xu5.co,co,3,mixed,dropping,2026-11-02,2026-11-28T03:21:59Z,rdap_verified,0
 xu6.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xu7.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xu8.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -22150,7 +22147,7 @@ xx3.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xx4.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xx5.co,co,3,mixed,available,2026-10-27,2026-11-25T03:23:58Z,rdap_verified,2
 xx6.co,co,3,mixed,available,2026-10-27,2026-11-25T03:23:58Z,rdap_verified,2
-xx9.co,co,3,mixed,dropping,2026-11-21,2026-11-27T03:23:29Z,rdap_verified,0
+xx9.co,co,3,mixed,dropping,2026-11-21,2026-11-28T03:21:59Z,rdap_verified,0
 xxj.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xxp.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xxq.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -22159,7 +22156,7 @@ xy1.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xy2.co,co,3,mixed,available,2026-10-27,2026-11-25T03:23:58Z,rdap_verified,2
 xy3.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xy4.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-xy5.co,co,3,mixed,dropping,2026-11-27,2026-11-27T03:23:29Z,rdap_verified,0
+xy5.co,co,3,mixed,dropping,2026-11-27,2026-11-28T03:21:59Z,rdap_verified,0
 xy6.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xy7.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 xy8.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -22260,7 +22257,7 @@ y1w.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 y1x.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 y1y.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 y1z.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-y24.co,co,3,mixed,dropping,2026-11-03,2026-11-27T03:23:29Z,rdap_verified,0
+y24.co,co,3,mixed,dropping,2026-11-03,2026-11-28T03:21:59Z,rdap_verified,0
 y26.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 y27.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 y28.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -22376,7 +22373,7 @@ y61.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 y62.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 y64.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 y65.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-y66.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+y66.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 y68.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 y69.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 y6a.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -22597,7 +22594,7 @@ yi4.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 yi5.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 yi6.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 yi7.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-yi8.co,co,3,mixed,dropping,2026-11-04,2026-11-27T03:23:29Z,rdap_verified,0
+yi8.co,co,3,mixed,dropping,2026-11-04,2026-11-28T03:21:59Z,rdap_verified,0
 yi9.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 yij.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 yik.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -22657,7 +22654,7 @@ ymt.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 ymw.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 ymx.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 yn0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-yn2.co,co,3,mixed,dropping,2026-11-19,2026-11-27T03:23:29Z,rdap_verified,0
+yn2.co,co,3,mixed,dropping,2026-11-19,2026-11-28T03:21:59Z,rdap_verified,0
 yn3.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 yn4.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 yn5.co,co,3,mixed,available,2026-10-27,2026-11-25T03:23:58Z,rdap_verified,2
@@ -22701,6 +22698,7 @@ ypz.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 yq0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 yq1.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 yq2.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
+yq3.co,co,3,mixed,dropping,2026-11-28,2026-11-28T03:21:59Z,rdap_verified,0
 yq4.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 yq5.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 yq6.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -22784,13 +22782,13 @@ yvn.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 yvo.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 yvp.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 yvu.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-yvv.co,co,3,letters,dropping,2026-11-15,2026-11-27T03:23:29Z,rdap_verified,0
+yvv.co,co,3,letters,dropping,2026-11-15,2026-11-28T03:21:59Z,rdap_verified,0
 yw0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 yw1.co,co,3,mixed,available,2026-10-27,2026-11-25T03:23:58Z,rdap_verified,2
 yw4.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 yw5.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 yw7.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-yw8.co,co,3,mixed,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+yw8.co,co,3,mixed,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 ywf.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 ywp.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 ywq.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -22831,7 +22829,7 @@ yy9.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 yyg.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 yyl.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 yyq.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-yyw.co,co,3,letters,dropping,2026-10-29,2026-11-27T03:23:29Z,rdap_verified,0
+yyw.co,co,3,letters,dropping,2026-10-29,2026-11-28T03:21:59Z,rdap_verified,0
 yyx.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 yz0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 yz2.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -22891,7 +22889,7 @@ z1d.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 z1e.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 z1f.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 z1h.co,co,3,mixed,available,2026-10-27,2026-11-23T03:24:18Z,rdap_verified,4
-z1i.co,co,3,mixed,dropping,2026-11-06,2026-11-27T03:23:29Z,rdap_verified,0
+z1i.co,co,3,mixed,dropping,2026-11-06,2026-11-28T03:21:59Z,rdap_verified,0
 z1k.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 z1l.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 z1n.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -22947,7 +22945,7 @@ z3e.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 z3f.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 z3g.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 z3h.co,co,3,mixed,available,2026-10-27,2026-11-23T03:24:18Z,rdap_verified,4
-z3i.co,co,3,mixed,dropping,2026-10-31,2026-11-27T03:23:29Z,rdap_verified,0
+z3i.co,co,3,mixed,dropping,2026-10-31,2026-11-28T03:21:59Z,rdap_verified,0
 z3j.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 z3k.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 z3l.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -23358,7 +23356,7 @@ zo9.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 zoa.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 zod.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 zof.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-zos.co,co,3,letters,dropping,2026-10-27,2026-11-27T03:23:29Z,rdap_verified,0
+zos.co,co,3,letters,dropping,2026-10-27,2026-11-28T03:21:59Z,rdap_verified,0
 zot.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 zov.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 zp0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -23439,7 +23437,7 @@ ztm.co,co,3,letters,available,2026-10-27,2026-11-25T03:23:58Z,rdap_verified,2
 ztn.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 ztr.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 zts.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-ztw.co,co,3,letters,dropping,2026-11-25,2026-11-27T03:23:29Z,rdap_verified,0
+ztw.co,co,3,letters,dropping,2026-11-25,2026-11-28T03:21:59Z,rdap_verified,0
 zu0.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 zu1.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 zu2.co,co,3,mixed,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
@@ -23482,7 +23480,7 @@ zwc.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 zwe.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 zwf.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 zwg.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
-zwi.co,co,3,letters,available,2026-10-27,2026-11-21T03:21:44Z,rdap_verified,6
+zwi.co,co,3,letters,available,2026-10-27,2026-11-21T03:21:44Z,rdap_verified,7
 zwp.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 zwq.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
 zwu.co,co,3,letters,available,2026-10-27,2026-11-20T03:22:27Z,rdap_verified,7
