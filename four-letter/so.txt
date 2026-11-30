@@ -201511,7 +201511,6 @@ looc.so
 lood.so
 looe.so
 loof.so
-loog.so
 looh.so
 looi.so
 looj.so
@@ -317985,6 +317984,7 @@ sgho.so
 sghp.so
 sghq.so
 sghr.so
+sghs.so
 sght.so
 sghu.so
 sghv.so
@@ -323440,6 +323440,7 @@ soog.so
 sooh.so
 sooi.so
 sooj.so
+sook.so
 soom.so
 sooo.so
 sooq.so
@@ -445843,6 +445844,7 @@ zooh.so
 zooi.so
 zooj.so
 zool.so
+zoon.so
 zooo.so
 zoop.so
 zooq.so
@@ -449861,7 +449863,6 @@ zuna.so
 zunb.so
 zunc.so
 zund.so
-zune.so
 zunf.so
 zung.so
 zunh.so

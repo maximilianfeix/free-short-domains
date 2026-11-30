@@ -315186,6 +315186,7 @@ scci.tools
 sccj.tools
 scck.tools
 sccl.tools
+sccm.tools
 sccn.tools
 scco.tools
 sccp.tools
@@ -318672,7 +318673,6 @@ shii.tools
 shij.tools
 shik.tools
 shil.tools
-shim.tools
 shin.tools
 shio.tools
 shiq.tools
@@ -319447,7 +319447,6 @@ simy.tools
 simz.tools
 sina.tools
 sinb.tools
-sinc.tools
 sind.tools
 sine.tools
 sinf.tools
@@ -324131,6 +324130,7 @@ spop.tools
 spoq.tools
 spor.tools
 spos.tools
+spot.tools
 spou.tools
 spov.tools
 spow.tools
