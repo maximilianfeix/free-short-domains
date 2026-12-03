@@ -5408,6 +5408,7 @@ aicm.so
 aicn.so
 aicp.so
 aicq.so
+aicr.so
 aics.so
 aict.so
 aicu.so
@@ -256522,7 +256523,6 @@ osrw.so
 osrx.so
 osry.so
 osrz.so
-ossa.so
 ossb.so
 ossc.so
 ossd.so
@@ -371415,6 +371415,7 @@ vicd.so
 vicf.so
 vicg.so
 vich.so
+vici.so
 vicj.so
 vick.so
 vicl.so
