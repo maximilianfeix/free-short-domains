@@ -12,33 +12,33 @@ curl -sL https://raw.githubusercontent.com/maximilianfeix/free-short-domains/mai
 
 ## Counts
 
-_Scan of 2026-12-03 03:30 UTC (snapshot `snapshot-2026-12-03`). Oldest registry check behind a listed name: 2026-11-20; checks older than 14 days are not listed. Click a number to open the list._
+_Scan of 2026-12-04 03:24 UTC (snapshot `snapshot-2026-12-04`). Oldest registry check behind a listed name: 2026-11-21; checks older than 14 days are not listed. Click a number to open the list._
 
-Coverage is not complete for `.ai` partial, `.io` partial, `.org` partial, `.run` partial (partial: some names not checked yet; stale: the latest scan failed; held: the latest scan looked implausible and was not used). Unchecked names are not counted as taken.
+Coverage is not complete for `.ai` partial, `.io` partial, `.org` partial, `.run` partial, `.so` partial (partial: some names not checked yet; stale: the latest scan failed; held: the latest scan looked implausible and was not used). Unchecked names are not counted as taken.
 
 | TLD | 1 char | 2 chars | 3 chars | 4 letters¹ | files |
 |---|--:|--:|--:|--:|---|
-| `.com` | [0](txt/com.txt) | [0](txt/com.txt) | [0](txt/com.txt) | [1,167](four-letter/com.txt) | [csv](csv/com.csv) · [txt](txt/com.txt) |
-| `.net` | [0](txt/net.txt) | [13](txt/net.txt) | [4,401](txt/net.txt) | [245,342](four-letter/net.txt) | [csv](csv/net.csv) · [txt](txt/net.txt) |
-| `.de` | [0](txt/de.txt) | [0](txt/de.txt) | [0](txt/de.txt) | [218,785](four-letter/de.txt) | [csv](csv/de.csv) · [txt](txt/de.txt) |
-| `.ai` | [0](txt/ai.txt) | [1](txt/ai.txt) | [23,287](txt/ai.txt) | [399,569](four-letter/ai.txt) | [csv](csv/ai.csv) · [txt](txt/ai.txt) |
-| `.io` | [0](txt/io.txt) | [2](txt/io.txt) | [20,751](txt/io.txt) | [391,937](four-letter/io.txt) | [csv](csv/io.csv) · [txt](txt/io.txt) |
-| `.dev` | [25](txt/dev.txt) | [669](txt/dev.txt) | [34,017](txt/dev.txt) | [407,749](four-letter/dev.txt) | [csv](csv/dev.csv) · [txt](txt/dev.txt) |
-| `.app` | [2](txt/app.txt) | [351](txt/app.txt) | [19,947](txt/app.txt) | [395,962](four-letter/app.txt) | [csv](csv/app.csv) · [txt](txt/app.txt) |
-| `.tools` | [11](txt/tools.txt) | [896](txt/tools.txt) | [35,383](txt/tools.txt) | [453,527](four-letter/tools.txt) | [csv](csv/tools.csv) · [txt](txt/tools.txt) |
-| `.co` | [0](txt/co.txt) | [47](txt/co.txt) | [23,315](txt/co.txt) | [411,366](four-letter/co.txt) | [csv](csv/co.csv) · [txt](txt/co.txt) |
-| `.org` | [0](txt/org.txt) | [0](txt/org.txt) | [2,120](txt/org.txt) | [254,873](four-letter/org.txt) | [csv](csv/org.csv) · [txt](txt/org.txt) |
-| `.xyz` | [9](txt/xyz.txt) | [581](txt/xyz.txt) | [11,366](txt/xyz.txt) | [71,377](four-letter/xyz.txt) | [csv](csv/xyz.csv) · [txt](txt/xyz.txt) |
-| `.so` | [0](txt/so.txt) | [0](txt/so.txt) | [45,143](txt/so.txt) | [453,574](four-letter/so.txt) | [csv](csv/so.csv) · [txt](txt/so.txt) |
-| `.to` | [0](txt/to.txt) | [0](txt/to.txt) | [33,455](txt/to.txt) | [448,055](four-letter/to.txt) | [csv](csv/to.csv) · [txt](txt/to.txt) |
-| `.cc` | [0](txt/cc.txt) | [16](txt/cc.txt) | [372](txt/cc.txt) | [347,789](four-letter/cc.txt) | [csv](csv/cc.csv) · [txt](txt/cc.txt) |
-| `.tv` | [0](txt/tv.txt) | [2](txt/tv.txt) | [2,426](txt/tv.txt) | [438,375](four-letter/tv.txt) | [csv](csv/tv.csv) · [txt](txt/tv.txt) |
-| `.fm` | [0](txt/fm.txt) | [1,066](txt/fm.txt) | [45,771](txt/fm.txt) | [454,269](four-letter/fm.txt) | [csv](csv/fm.csv) · [txt](txt/fm.txt) |
-| `.is` | [0](txt/is.txt) | [0](txt/is.txt) | [2,745](txt/is.txt) | [450,301](four-letter/is.txt) | [csv](csv/is.csv) · [txt](txt/is.txt) |
-| `.ly` | [0](txt/ly.txt) | [0](txt/ly.txt) | [0](txt/ly.txt) | [452,911](four-letter/ly.txt) | [csv](csv/ly.csv) · [txt](txt/ly.txt) |
-| `.run` | [0](txt/run.txt) | [683](txt/run.txt) | [35,911](txt/run.txt) | [450,565](four-letter/run.txt) | [csv](csv/run.csv) · [txt](txt/run.txt) |
-| `.inc` | [8](txt/inc.txt) | [1,143](txt/inc.txt) | [44,994](txt/inc.txt) | [456,202](four-letter/inc.txt) | [csv](csv/inc.csv) · [txt](txt/inc.txt) |
-| **all** | 55 | 5,470 | 385,404 | 7,203,695 | [csv](csv/all.csv) |
+| `.com` | [0](txt/com.txt) | [0](txt/com.txt) | [0](txt/com.txt) | [1,182](four-letter/com.txt) | [csv](csv/com.csv) · [txt](txt/com.txt) |
+| `.net` | [0](txt/net.txt) | [13](txt/net.txt) | [4,380](txt/net.txt) | [245,541](four-letter/net.txt) | [csv](csv/net.csv) · [txt](txt/net.txt) |
+| `.de` | [0](txt/de.txt) | [0](txt/de.txt) | [0](txt/de.txt) | [218,797](four-letter/de.txt) | [csv](csv/de.csv) · [txt](txt/de.txt) |
+| `.ai` | [0](txt/ai.txt) | [1](txt/ai.txt) | [23,285](txt/ai.txt) | [399,536](four-letter/ai.txt) | [csv](csv/ai.csv) · [txt](txt/ai.txt) |
+| `.io` | [0](txt/io.txt) | [2](txt/io.txt) | [20,736](txt/io.txt) | [391,908](four-letter/io.txt) | [csv](csv/io.csv) · [txt](txt/io.txt) |
+| `.dev` | [25](txt/dev.txt) | [669](txt/dev.txt) | [34,009](txt/dev.txt) | [407,704](four-letter/dev.txt) | [csv](csv/dev.csv) · [txt](txt/dev.txt) |
+| `.app` | [2](txt/app.txt) | [351](txt/app.txt) | [19,880](txt/app.txt) | [395,877](four-letter/app.txt) | [csv](csv/app.csv) · [txt](txt/app.txt) |
+| `.tools` | [11](txt/tools.txt) | [896](txt/tools.txt) | [35,440](txt/tools.txt) | [453,527](four-letter/tools.txt) | [csv](csv/tools.csv) · [txt](txt/tools.txt) |
+| `.co` | [0](txt/co.txt) | [47](txt/co.txt) | [23,316](txt/co.txt) | [411,368](four-letter/co.txt) | [csv](csv/co.csv) · [txt](txt/co.txt) |
+| `.org` | [0](txt/org.txt) | [0](txt/org.txt) | [1,997](txt/org.txt) | [254,872](four-letter/org.txt) | [csv](csv/org.csv) · [txt](txt/org.txt) |
+| `.xyz` | [9](txt/xyz.txt) | [581](txt/xyz.txt) | [11,345](txt/xyz.txt) | [76,499](four-letter/xyz.txt) | [csv](csv/xyz.csv) · [txt](txt/xyz.txt) |
+| `.so` | [0](txt/so.txt) | [0](txt/so.txt) | [45,145](txt/so.txt) | [453,573](four-letter/so.txt) | [csv](csv/so.csv) · [txt](txt/so.txt) |
+| `.to` | [0](txt/to.txt) | [0](txt/to.txt) | [33,461](txt/to.txt) | [448,050](four-letter/to.txt) | [csv](csv/to.csv) · [txt](txt/to.txt) |
+| `.cc` | [0](txt/cc.txt) | [16](txt/cc.txt) | [371](txt/cc.txt) | [347,752](four-letter/cc.txt) | [csv](csv/cc.csv) · [txt](txt/cc.txt) |
+| `.tv` | [0](txt/tv.txt) | [2](txt/tv.txt) | [2,417](txt/tv.txt) | [438,373](four-letter/tv.txt) | [csv](csv/tv.csv) · [txt](txt/tv.txt) |
+| `.fm` | [0](txt/fm.txt) | [1,066](txt/fm.txt) | [45,768](txt/fm.txt) | [454,267](four-letter/fm.txt) | [csv](csv/fm.csv) · [txt](txt/fm.txt) |
+| `.is` | [0](txt/is.txt) | [0](txt/is.txt) | [2,745](txt/is.txt) | [450,302](four-letter/is.txt) | [csv](csv/is.csv) · [txt](txt/is.txt) |
+| `.ly` | [0](txt/ly.txt) | [0](txt/ly.txt) | [0](txt/ly.txt) | [452,906](four-letter/ly.txt) | [csv](csv/ly.csv) · [txt](txt/ly.txt) |
+| `.run` | [0](txt/run.txt) | [683](txt/run.txt) | [35,880](txt/run.txt) | [450,568](four-letter/run.txt) | [csv](csv/run.csv) · [txt](txt/run.txt) |
+| `.inc` | [8](txt/inc.txt) | [1,143](txt/inc.txt) | [44,973](txt/inc.txt) | [456,202](four-letter/inc.txt) | [csv](csv/inc.csv) · [txt](txt/inc.txt) |
+| **all** | 55 | 5,470 | 385,148 | 7,208,804 | [csv](csv/all.csv) |
 
 ¹ a–z only, not in the zone (DNS check, not RDAP-verified). Full 4 character lists with digits and hyphens: [shortfree data release](https://github.com/maximilianfeix/shortfree/releases/tag/data).
 
@@ -46,7 +46,7 @@ Coverage is not complete for `.ai` partial, `.io` partial, `.org` partial, `.run
 
 Names the registry reported as registered or dropping that it now reports as not registered.
 
-`0-k.co` · `259.ai` · `274.ai` · `279.ai` · `285.ai` · `4vv.co` · `7sf.co` · `a7l.co` · `aqh.io` · `aqv.io` · `b83.co` · `bpa.to` · `dzv.io` · `ehq.ai` · `ewv.io` · `g63.co` · `gjo.io` · `jbq.io` · `k2a.io` · `mrx.to` · `o5a.co` · `pv4.co` · `q38.co` · `qbh.io` · `qsu.io` · `skz.io` · `t3b.co` · `the.tv` · `txd.io` · `x9z.co`
+`885.so` · `a2p.to` · `asp.so` · `b2p.io` · `bwz.io` · `get.to` · `hop.to` · `jp1.io` · `kde.to` · `kr2.ai` · `kxo.io` · `l20.co` · `ljy.io` · `lxs.to` · `pju.io` · `qkq.io` · `qmq.io` · `run.to` · `txz.io` · `uyb.io` · `vyn.to` · `wuq.io` · `xeb.co` · `zap.to` · `zip.to` · `1es.xyz` · `1hz.dev` · `1j1.net` · `1sa.xyz` · `2nc.dev`
 
 ## Files
 
