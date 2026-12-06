@@ -57820,7 +57820,6 @@ dinq.so
 dinr.so
 dins.so
 dint.so
-dinu.so
 dinv.so
 dinw.so
 dinx.so
@@ -190761,6 +190760,7 @@ kylw.so
 kylx.so
 kyly.so
 kylz.so
+kyma.so
 kymb.so
 kymc.so
 kymd.so
