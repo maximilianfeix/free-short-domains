@@ -94350,7 +94350,6 @@ fmih.is
 fmii.is
 fmij.is
 fmik.is
-fmil.is
 fmim.is
 fmin.is
 fmio.is
@@ -95834,6 +95833,7 @@ fooh.is
 fooi.is
 fooj.is
 fook.is
+foom.is
 foon.is
 fooo.is
 foop.is
@@ -207325,7 +207325,6 @@ maam.is
 maao.is
 maap.is
 maaq.is
-maat.is
 maau.is
 maav.is
 maaw.is
@@ -207565,6 +207564,7 @@ mald.is
 malf.is
 malg.is
 malh.is
+mali.is
 malj.is
 malk.is
 malm.is
@@ -207756,6 +207756,7 @@ maun.is
 mauo.is
 maup.is
 mauq.is
+maur.is
 maut.is
 mauu.is
 mauw.is
@@ -209990,6 +209991,7 @@ medq.is
 medt.is
 medv.is
 medw.is
+medx.is
 medy.is
 medz.is
 meea.is
@@ -212825,7 +212827,6 @@ milv.is
 milw.is
 milx.is
 milz.is
-mima.is
 mimb.is
 mimc.is
 mimd.is
@@ -212833,7 +212834,6 @@ mime.is
 mimf.is
 mimg.is
 mimh.is
-mimi.is
 mimj.is
 mimk.is
 miml.is
@@ -213004,6 +213004,7 @@ mitv.is
 mitw.is
 mitx.is
 mity.is
+mitz.is
 miua.is
 miub.is
 miuc.is
@@ -328546,6 +328547,7 @@ takp.is
 takq.is
 takr.is
 taks.is
+takt.is
 taku.is
 takv.is
 takw.is
@@ -333267,7 +333269,6 @@ thnx.is
 thny.is
 thnz.is
 thoa.is
-thob.is
 thoc.is
 thod.is
 thoe.is
@@ -340685,6 +340686,7 @@ tstz.is
 tsua.is
 tsub.is
 tsuc.is
+tsud.is
 tsue.is
 tsuf.is
 tsug.is
@@ -342387,6 +342389,7 @@ tvip.is
 tviq.is
 tvir.is
 tvis.is
+tvit.is
 tviu.is
 tviv.is
 tviw.is
