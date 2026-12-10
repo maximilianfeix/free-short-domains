@@ -12218,6 +12218,7 @@ asdw.inc
 asdx.inc
 asdy.inc
 asdz.inc
+asea.inc
 aseb.inc
 asec.inc
 ased.inc
@@ -370225,6 +370226,7 @@ vcsk.inc
 vcsl.inc
 vcsm.inc
 vcsn.inc
+vcso.inc
 vcsp.inc
 vcsq.inc
 vcsr.inc

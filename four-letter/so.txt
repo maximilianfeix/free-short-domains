@@ -885,7 +885,6 @@ abio.so
 abip.so
 abiq.so
 abir.so
-abis.so
 abit.so
 abiu.so
 abiv.so
@@ -7853,7 +7852,6 @@ alui.so
 aluj.so
 aluk.so
 alul.so
-alum.so
 alun.so
 aluo.so
 alup.so
@@ -11679,7 +11677,6 @@ aroj.so
 arok.so
 arol.so
 arom.so
-aron.so
 aroo.so
 arop.so
 aroq.so
@@ -251207,7 +251204,6 @@ oksw.so
 oksx.so
 oksy.so
 oksz.so
-okta.so
 oktb.so
 oktc.so
 oktd.so
