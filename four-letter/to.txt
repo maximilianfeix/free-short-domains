@@ -19873,7 +19873,6 @@ belw.to
 belx.to
 bely.to
 belz.to
-bema.to
 bemb.to
 bemc.to
 bemd.to
@@ -20169,7 +20168,6 @@ beyd.to
 beye.to
 beyf.to
 beyg.to
-beyh.to
 beyi.to
 beyj.to
 beyk.to
@@ -24274,7 +24272,6 @@ blcs.to
 blct.to
 blcu.to
 blcv.to
-blcw.to
 blcx.to
 blcy.to
 blcz.to
@@ -29159,7 +29156,6 @@ bspg.to
 bsph.to
 bspi.to
 bspj.to
-bspk.to
 bspl.to
 bspm.to
 bspn.to
@@ -30113,7 +30109,6 @@ buax.to
 buay.to
 buaz.to
 buba.to
-bubb.to
 bubc.to
 bubd.to
 bube.to
@@ -148919,6 +148914,7 @@ irlo.to
 irlp.to
 irlq.to
 irlr.to
+irls.to
 irlt.to
 irlu.to
 irlv.to
@@ -270349,7 +270345,6 @@ pstn.to
 psto.to
 pstp.to
 pstq.to
-pstr.to
 psts.to
 pstt.to
 pstu.to
@@ -384137,7 +384132,6 @@ wisn.to
 wiso.to
 wisq.to
 wisr.to
-wiss.to
 wisu.to
 wisv.to
 wisw.to
