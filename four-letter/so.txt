@@ -35112,7 +35112,6 @@ capa.so
 capb.so
 capc.so
 capd.so
-cape.so
 capf.so
 capg.so
 caph.so
@@ -44177,7 +44176,6 @@ cocw.so
 cocx.so
 cocy.so
 cocz.so
-coda.so
 codb.so
 codc.so
 codd.so
@@ -44414,6 +44412,7 @@ coml.so
 comm.so
 comn.so
 como.so
+comp.so
 comq.so
 comr.so
 coms.so
