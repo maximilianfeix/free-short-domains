@@ -55332,7 +55332,6 @@ devk.so
 devl.so
 devm.so
 devn.so
-devo.so
 devp.so
 devq.so
 devr.so
@@ -57482,7 +57481,6 @@ diah.so
 diai.so
 diaj.so
 diak.so
-dial.so
 diam.so
 diao.so
 diap.so
@@ -58007,7 +58005,6 @@ divk.so
 divl.so
 divm.so
 divn.so
-divo.so
 divp.so
 divq.so
 divr.so
@@ -63511,6 +63508,7 @@ drat.so
 drau.so
 drav.so
 drax.so
+dray.so
 draz.so
 drba.so
 drbb.so
@@ -188200,6 +188198,7 @@ kurk.so
 kurl.so
 kurm.so
 kurn.so
+kuro.so
 kurp.so
 kurq.so
 kurr.so
@@ -302115,7 +302114,6 @@ ripa.so
 ripb.so
 ripc.so
 ripd.so
-ripe.so
 ripf.so
 ripg.so
 riph.so
