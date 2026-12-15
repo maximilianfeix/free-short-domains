@@ -216324,6 +216324,7 @@ miqw.inc
 miqx.inc
 miqy.inc
 miqz.inc
+mira.inc
 mirb.inc
 mirc.inc
 mird.inc
@@ -338126,6 +338127,7 @@ thel.inc
 them.inc
 then.inc
 thep.inc
+theq.inc
 ther.inc
 thes.inc
 thet.inc
