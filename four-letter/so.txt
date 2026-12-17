@@ -1704,7 +1704,6 @@ acoo.so
 acop.so
 acoq.so
 acor.so
-acos.so
 acot.so
 acou.so
 acov.so
@@ -5865,6 +5864,7 @@ aiuw.so
 aiux.so
 aiuy.so
 aiuz.so
+aiva.so
 aivb.so
 aivc.so
 aivd.so
@@ -7471,6 +7471,7 @@ alfd.so
 alff.so
 alfg.so
 alfh.so
+alfi.so
 alfj.so
 alfk.so
 alfl.so
