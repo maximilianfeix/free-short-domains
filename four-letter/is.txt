@@ -17292,6 +17292,7 @@ baio.is
 baip.is
 baiq.is
 bair.is
+bais.is
 bait.is
 baiu.is
 baiv.is
@@ -17510,6 +17511,7 @@ basf.is
 basg.is
 basi.is
 basj.is
+bask.is
 basl.is
 basm.is
 basn.is
@@ -19990,6 +19992,7 @@ beln.is
 belo.is
 belp.is
 belq.is
+belr.is
 bels.is
 belu.is
 belv.is
@@ -20122,7 +20125,6 @@ berd.is
 bere.is
 berf.is
 berh.is
-beri.is
 berj.is
 berl.is
 berm.is
@@ -20265,7 +20267,6 @@ bexe.is
 bexf.is
 bexg.is
 bexh.is
-bexi.is
 bexj.is
 bexk.is
 bexl.is
@@ -26660,7 +26661,6 @@ boog.is
 booh.is
 booi.is
 booj.is
-boon.is
 booo.is
 booq.is
 boor.is
@@ -141596,6 +141596,7 @@ ifip.is
 ifiq.is
 ifir.is
 ifis.is
+ifit.is
 ifiu.is
 ifiv.is
 ifiw.is
@@ -259170,7 +259171,6 @@ pacp.is
 pacq.is
 pacr.is
 pacs.is
-pact.is
 pacu.is
 pacv.is
 pacw.is
