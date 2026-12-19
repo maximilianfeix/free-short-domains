@@ -34690,6 +34690,7 @@ cadu.ly
 cadv.ly
 cadw.ly
 cadx.ly
+cady.ly
 cadz.ly
 caea.ly
 caeb.ly
@@ -39044,6 +39045,7 @@ cgqy.ly
 cgqz.ly
 cgra.ly
 cgrb.ly
+cgrc.ly
 cgrd.ly
 cgre.ly
 cgrf.ly
@@ -39646,7 +39648,6 @@ chos.ly
 chot.ly
 chou.ly
 chov.ly
-chow.ly
 chox.ly
 choy.ly
 choz.ly
@@ -44381,6 +44382,7 @@ coqy.ly
 coqz.ly
 corb.ly
 corc.ly
+core.ly
 corf.ly
 corg.ly
 corh.ly
@@ -159311,6 +159313,7 @@ jeei.ly
 jeej.ly
 jeek.ly
 jeel.ly
+jeem.ly
 jeen.ly
 jeeo.ly
 jeeq.ly
@@ -166403,6 +166406,7 @@ josd.ly
 jose.ly
 josf.ly
 josg.ly
+josh.ly
 josi.ly
 josj.ly
 josk.ly
@@ -287228,7 +287232,6 @@ qnep.ly
 qneq.ly
 qner.ly
 qnes.ly
-qnet.ly
 qneu.ly
 qnev.ly
 qnew.ly
@@ -289883,7 +289886,6 @@ qrcy.ly
 qrcz.ly
 qrda.ly
 qrdb.ly
-qrdc.ly
 qrdd.ly
 qrde.ly
 qrdf.ly
