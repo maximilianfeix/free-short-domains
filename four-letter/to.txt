@@ -7489,7 +7489,6 @@ alln.to
 allp.to
 allq.to
 allr.to
-alls.to
 allt.to
 allu.to
 allv.to
@@ -120620,7 +120619,6 @@ havt.to
 havu.to
 havw.to
 havx.to
-havy.to
 havz.to
 hawb.to
 hawc.to
@@ -129733,6 +129731,7 @@ hoor.to
 hoos.to
 hoou.to
 hoov.to
+hoow.to
 hoox.to
 hooy.to
 hooz.to
@@ -254520,7 +254519,6 @@ outp.to
 outq.to
 outr.to
 outs.to
-outt.to
 outu.to
 outv.to
 outw.to
