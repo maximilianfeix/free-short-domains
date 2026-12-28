@@ -208339,6 +208339,7 @@ lysp.so
 lysq.so
 lysr.so
 lyss.so
+lyst.so
 lysu.so
 lysv.so
 lysw.so
@@ -327277,7 +327278,6 @@ suip.so
 suiq.so
 suir.so
 suis.so
-suit.so
 suiu.so
 suiv.so
 suiw.so
@@ -327794,7 +327794,6 @@ svdc.so
 svdd.so
 svde.so
 svdf.so
-svdg.so
 svdh.so
 svdi.so
 svdj.so
@@ -452672,6 +452671,7 @@ zyrk.so
 zyrl.so
 zyrm.so
 zyrn.so
+zyro.so
 zyrp.so
 zyrq.so
 zyrr.so
