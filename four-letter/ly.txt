@@ -88413,6 +88413,7 @@ fcmo.ly
 fcmp.ly
 fcmq.ly
 fcmr.ly
+fcms.ly
 fcmt.ly
 fcmu.ly
 fcmv.ly
@@ -89542,6 +89543,7 @@ feeh.ly
 feei.ly
 feej.ly
 feek.ly
+feel.ly
 feem.ly
 feen.ly
 feeo.ly
@@ -92566,6 +92568,7 @@ firw.ly
 firx.ly
 firy.ly
 firz.ly
+fisa.ly
 fisb.ly
 fisc.ly
 fisd.ly
@@ -216269,7 +216272,6 @@ mlir.ly
 mlis.ly
 mlit.ly
 mliu.ly
-mliv.ly
 mliw.ly
 mlix.ly
 mliy.ly
@@ -332932,7 +332934,6 @@ tdtp.ly
 tdtq.ly
 tdtr.ly
 tdts.ly
-tdtt.ly
 tdtu.ly
 tdtv.ly
 tdtw.ly
@@ -333971,6 +333972,7 @@ tfio.ly
 tfip.ly
 tfiq.ly
 tfir.ly
+tfis.ly
 tfit.ly
 tfiu.ly
 tfiv.ly
@@ -335797,7 +335799,6 @@ tibk.ly
 tibl.ly
 tibm.ly
 tibn.ly
-tibo.ly
 tibp.ly
 tibq.ly
 tibs.ly
@@ -337819,6 +337820,7 @@ tlck.ly
 tlcl.ly
 tlcm.ly
 tlcn.ly
+tlcp.ly
 tlcq.ly
 tlcr.ly
 tlcs.ly
@@ -342280,7 +342282,6 @@ truo.ly
 trup.ly
 truq.ly
 trur.ly
-trus.ly
 trut.ly
 truu.ly
 truv.ly
