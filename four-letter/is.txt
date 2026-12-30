@@ -109115,7 +109115,6 @@ gimv.is
 gimw.is
 gimx.is
 gimz.is
-gina.is
 ginb.is
 ginc.is
 gind.is
@@ -110968,7 +110967,6 @@ glhb.is
 glhc.is
 glhd.is
 glhe.is
-glhf.is
 glhg.is
 glhh.is
 glhi.is
@@ -113032,7 +113030,6 @@ gojw.is
 gojx.is
 gojy.is
 gojz.is
-goka.is
 gokb.is
 gokc.is
 gokd.is
@@ -114782,7 +114779,6 @@ grae.is
 grag.is
 grah.is
 graj.is
-gral.is
 gran.is
 grao.is
 grap.is
@@ -234224,6 +234220,7 @@ noun.is
 nouo.is
 noup.is
 nouq.is
+nous.is
 nout.is
 nouu.is
 nouv.is
@@ -238154,7 +238151,6 @@ nurb.is
 nurc.is
 nurd.is
 nure.is
-nurf.is
 nurg.is
 nurh.is
 nuri.is
