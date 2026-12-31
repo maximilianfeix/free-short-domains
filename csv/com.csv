@@ -1,2 +1,3 @@
 domain,tld,length,kind,status,first_seen,checked_at,verification,evidence_age_days
-ru1.com,com,3,mixed,dropping,2026-11-18,2026-12-29T03:28:22Z,rdap_verified,0
+4ur.com,com,3,mixed,dropping,2026-12-30,2026-12-30T03:22:16Z,rdap_verified,0
+ru1.com,com,3,mixed,dropping,2026-11-18,2026-12-30T03:22:16Z,rdap_verified,0

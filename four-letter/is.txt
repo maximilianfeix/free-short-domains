@@ -6629,7 +6629,6 @@ akam.is
 akan.is
 akao.is
 akaq.is
-akar.is
 akas.is
 akat.is
 akau.is
@@ -8095,7 +8094,6 @@ amil.is
 amim.is
 amio.is
 amip.is
-amir.is
 amiu.is
 amiv.is
 amiw.is
@@ -8225,6 +8223,7 @@ amnv.is
 amnw.is
 amnx.is
 amny.is
+amnz.is
 amoa.is
 amob.is
 amoc.is
@@ -8257,7 +8256,6 @@ amph.is
 ampi.is
 ampj.is
 ampk.is
-ampl.is
 ampm.is
 ampn.is
 ampo.is
@@ -123443,7 +123441,6 @@ heaw.is
 heax.is
 heay.is
 heaz.is
-heba.is
 hebb.is
 hebc.is
 hebd.is
@@ -130336,7 +130333,6 @@ hokq.is
 hokr.is
 hoks.is
 hokt.is
-hoku.is
 hokv.is
 hokw.is
 hokx.is
@@ -132158,6 +132154,7 @@ hreb.is
 hrec.is
 hred.is
 hree.is
+href.is
 hreg.is
 hreh.is
 hrei.is
@@ -253501,7 +253498,6 @@ orqx.is
 orqy.is
 orqz.is
 orra.is
-orrb.is
 orrc.is
 orrd.is
 orre.is

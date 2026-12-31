@@ -5680,6 +5680,7 @@ aink.so
 ainl.so
 ainm.so
 ainn.so
+aino.so
 ainp.so
 ainq.so
 ainr.so
@@ -7806,6 +7807,7 @@ alsk.so
 alsl.so
 alsm.so
 alsn.so
+also.so
 alsp.so
 alsq.so
 alsr.so
@@ -12358,6 +12360,7 @@ aspi.so
 aspj.so
 aspk.so
 aspl.so
+aspm.so
 aspn.so
 aspo.so
 aspp.so
@@ -251411,7 +251414,6 @@ olat.so
 olau.so
 olav.so
 olaw.so
-olax.so
 olay.so
 olaz.so
 olba.so
@@ -258025,6 +258027,7 @@ ouye.so
 ouyf.so
 ouyg.so
 ouyh.so
+ouyi.so
 ouyj.so
 ouyk.so
 ouyl.so
@@ -371620,7 +371623,6 @@ vikk.so
 vikl.so
 vikm.so
 vikn.so
-viko.so
 vikp.so
 vikq.so
 vikr.so
