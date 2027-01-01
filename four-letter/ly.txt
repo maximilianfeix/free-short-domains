@@ -23047,6 +23047,7 @@ bitq.ly
 bitr.ly
 bitu.ly
 bitv.ly
+bitw.ly
 bitz.ly
 biua.ly
 biub.ly
@@ -24774,7 +24775,6 @@ blil.ly
 blim.ly
 blin.ly
 blio.ly
-blip.ly
 bliq.ly
 blir.ly
 blis.ly
@@ -27031,7 +27031,6 @@ boso.ly
 bosp.ly
 bosq.ly
 bosr.ly
-boss.ly
 bost.ly
 bosu.ly
 bosv.ly
@@ -266584,7 +266583,6 @@ piml.ly
 pimm.ly
 pimn.ly
 pimo.ly
-pimp.ly
 pimq.ly
 pimr.ly
 pims.ly
@@ -383164,6 +383162,7 @@ waoo.ly
 waop.ly
 waoq.ly
 waor.ly
+waos.ly
 waot.ly
 waou.ly
 waov.ly
@@ -383201,7 +383200,6 @@ waqb.ly
 waqc.ly
 waqd.ly
 waqe.ly
-waqf.ly
 waqg.ly
 waqh.ly
 waqi.ly

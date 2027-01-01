@@ -20038,7 +20038,6 @@ benm.is
 benp.is
 benr.is
 benv.is
-benx.is
 beny.is
 beoa.is
 beob.is
@@ -20127,6 +20126,7 @@ berh.is
 berj.is
 berl.is
 berm.is
+bern.is
 berp.is
 berq.is
 berr.is
@@ -26649,6 +26649,7 @@ bonx.is
 bony.is
 bonz.is
 booa.is
+boob.is
 booc.is
 bood.is
 booe.is
@@ -30292,7 +30293,6 @@ buax.is
 buay.is
 buaz.is
 buba.is
-bubb.is
 bubc.is
 bubd.is
 bube.is
@@ -149864,6 +149864,7 @@ iruj.is
 iruk.is
 irul.is
 irum.is
+irun.is
 iruo.is
 irup.is
 iruq.is
@@ -261754,7 +261755,6 @@ peam.is
 pean.is
 peao.is
 peap.is
-pear.is
 peas.is
 peau.is
 peav.is
@@ -264853,7 +264853,6 @@ piso.is
 pisp.is
 pisq.is
 pisr.is
-piss.is
 pisu.is
 pisv.is
 pisw.is
@@ -272794,7 +272793,6 @@ puqw.is
 puqx.is
 puqy.is
 puqz.is
-pura.is
 purb.is
 purc.is
 purd.is

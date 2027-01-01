@@ -27135,7 +27135,6 @@ boro.so
 borp.so
 borq.so
 borr.so
-bors.so
 bort.so
 boru.so
 borv.so
@@ -33197,6 +33196,7 @@ bxso.so
 bxsp.so
 bxsq.so
 bxsr.so
+bxss.so
 bxst.so
 bxsu.so
 bxsv.so
@@ -142966,6 +142966,7 @@ ifio.so
 ifip.so
 ifiq.so
 ifir.so
+ifis.so
 ifit.so
 ifiu.so
 ifiv.so
@@ -151757,7 +151758,6 @@ iskz.so
 islb.so
 islc.so
 isld.so
-isle.so
 islf.so
 islg.so
 islh.so
@@ -261831,7 +261831,6 @@ papn.so
 papo.so
 papp.so
 papq.so
-papr.so
 paps.so
 papt.so
 papu.so
@@ -388970,6 +388969,7 @@ wifa.so
 wifb.so
 wifc.so
 wifd.so
+wife.so
 wiff.so
 wifg.so
 wifh.so
